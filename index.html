@@ -1,707 +1,1097 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>OOHLIB — 데이터 기반 옥외광고 미디어 플래닝 플랫폼</title>
+    <meta
+      name="description"
+      content="전국 옥외 매체 데이터와 유동인구 분석을 결합해 최적의 미디어 믹스와 예상 노출 성과를 설계하는 OOH 미디어 플래닝 플랫폼 OOHLIB."
+    />
+    <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/variable/pretendardvariable.css"
+    />
+    <link rel="stylesheet" href="./styles.css?v=20261202" />
+  </head>
 
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>OOHLIB — 데이터 기반 옥외광고 미디어 플래닝 플랫폼</title>
-  <meta name="description" content="전국 옥외 매체 데이터와 유동인구 분석을 결합해 최적의 미디어 믹스와 예상 노출 성과를 설계하는 OOH 미디어 플래닝 플랫폼 OOHLIB." />
-  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
-  <link rel="stylesheet"
-    href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/variable/pretendardvariable.css" />
-  <link rel="stylesheet" href="./styles.css?v=20261202" />
-</head>
+  <body>
+    <!-- 상단 네비게이션 -->
+    <header class="site-header" id="top">
+      <div class="container header-inner">
+        <a href="#top" class="brand" aria-label="OOHLIB 홈으로 이동">
+          <span class="brand-mark" aria-hidden="true">
+            <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+              <rect x="2" y="2" width="24" height="24" rx="7" fill="#2563EB" />
+              <circle
+                cx="11.5"
+                cy="12"
+                r="4.5"
+                stroke="#FFFFFF"
+                stroke-width="2.2"
+              />
+              <path
+                d="M18 9V19H21.5"
+                stroke="#93C5FD"
+                stroke-width="2.2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+              <circle cx="11.5" cy="12" r="1.5" fill="#FFFFFF" />
+            </svg>
+          </span>
+          <span class="brand-text">OOHLIB</span>
+        </a>
 
-<body>
-  <!-- 상단 네비게이션 -->
-  <header class="site-header" id="top">
-    <div class="container header-inner">
-      <a href="#top" class="brand" aria-label="OOHLIB 홈으로 이동">
-        <span class="brand-mark" aria-hidden="true">
-          <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
-            <rect x="2" y="2" width="24" height="24" rx="7" fill="#2563EB" />
-            <circle cx="11.5" cy="12" r="4.5" stroke="#FFFFFF" stroke-width="2.2" />
-            <path d="M18 9V19H21.5" stroke="#93C5FD" stroke-width="2.2" stroke-linecap="round"
-              stroke-linejoin="round" />
-            <circle cx="11.5" cy="12" r="1.5" fill="#FFFFFF" />
-          </svg>
-        </span>
-        <span class="brand-text">OOHLIB</span>
-      </a>
+        <nav class="main-nav" aria-label="주요 메뉴">
+          <a href="#why-oohlib">왜 OOHLIB인가</a>
+          <a href="#features">핵심 기능</a>
+          <a href="#data-engine">데이터 엔진</a>
+          <a href="#use-cases">활용 사례</a>
+          <a href="#faq">FAQ</a>
+        </nav>
 
-      <nav class="main-nav" aria-label="주요 메뉴">
-        <a href="#why-oohlib">왜 OOHLIB인가</a>
-        <a href="#features">핵심 기능</a>
-        <a href="#data-engine">데이터 엔진</a>
-        <a href="#use-cases">활용 사례</a>
-        <a href="#faq">FAQ</a>
-      </nav>
-
-      <div class="header-actions">
-        <a href="#demo-request" class="btn btn-primary btn-sm">도입 문의</a>
-        <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-label="메뉴 열기" aria-expanded="false"
-          aria-controls="mobileDrawer">
-          <span></span>
-          <span></span>
-          <span></span>
-        </button>
+        <div class="header-actions">
+          <a href="#demo-request" class="btn btn-primary btn-sm">도입 문의</a>
+          <button
+            type="button"
+            class="mobile-menu-btn"
+            id="mobileMenuBtn"
+            aria-label="메뉴 열기"
+            aria-expanded="false"
+            aria-controls="mobileDrawer"
+          >
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </div>
       </div>
-    </div>
 
-    <!-- 모바일 드로어 메뉴 -->
-    <div class="mobile-drawer" id="mobileDrawer" hidden>
-      <nav class="mobile-nav" aria-label="모바일 메뉴">
-        <a href="#why-oohlib">왜 OOHLIB인가</a>
-        <a href="#features">핵심 기능</a>
-        <a href="#data-engine">데이터 엔진</a>
-        <a href="#use-cases">활용 사례</a>
-        <a href="#faq">FAQ</a>
-        <a href="#demo-request" class="btn btn-primary btn-block">도입 문의하기</a>
-      </nav>
-    </div>
-  </header>
+      <!-- 모바일 드로어 메뉴 -->
+      <div class="mobile-drawer" id="mobileDrawer" hidden>
+        <nav class="mobile-nav" aria-label="모바일 메뉴">
+          <a href="#why-oohlib">왜 OOHLIB인가</a>
+          <a href="#features">핵심 기능</a>
+          <a href="#data-engine">데이터 엔진</a>
+          <a href="#use-cases">활용 사례</a>
+          <a href="#faq">FAQ</a>
+          <a href="#demo-request" class="btn btn-primary btn-block"
+            >도입 문의하기</a
+          >
+        </nav>
+      </div>
+    </header>
 
-  <main>
-    <!-- 1. Hero Section -->
-    <section class="hero">
-      <div class="hero-bg-grid" aria-hidden="true"></div>
-      <div class="container hero-grid">
-        <div class="hero-copy">
-          <div class="eyebrow">
-            <span class="eyebrow-dot" aria-hidden="true"></span>
-            Data-Driven OOH Media Planning Platform
-          </div>
-          <h1>
-            감으로 진행되는 옥외광고에,<br />
-            <span class="text-accent">데이터 기반</span> 미디어 플래닝을
-          </h1>
-          <p class="hero-desc">
-            DOOH·빌보드·교통 등 매체 정보 데이터와 유동인구 지표를 하나로 통합했습니다.
-            <br />표준화된 통합 지표인 <span class="text-accent">OOHINDEX</span>를 활용해
-            <br />캠페인 목표에 맞는 최적 미디어 믹스를 몇 분 만에 찾아낼 수 있습니다.
-          </p>
-
-          <div class="hero-cta-group">
-            <a href="#demo-request" class="btn btn-primary btn-lg">
-              무료 데모 신청하기
-              <svg width="18" height="18" viewBox="0 0 20 20" fill="none" aria-hidden="true">
-                <path d="M4.5 10H15.5M15.5 10L11 5.5M15.5 10L11 14.5" stroke="currentColor" stroke-width="1.8"
-                  stroke-linecap="round" stroke-linejoin="round" />
-              </svg>
-            </a>
-            <a href="#features" class="btn btn-outline btn-lg">
-              핵심 기능 살펴보기
-            </a>
-          </div>
-
-          <div class="hero-metrics" aria-label="플랫폼 핵심 가치 지표">
-            <div class="hero-metric-item">
-              <strong>지도 기반 매체 정보</strong>
-              <span>표준화 옥외 매체 DB</span>
+    <main>
+      <!-- 1. Hero Section -->
+      <section class="hero">
+        <div class="hero-bg-grid" aria-hidden="true"></div>
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <div class="eyebrow">
+              <span class="eyebrow-dot" aria-hidden="true"></span>
+              Data-Driven OOH Media Planning Platform
             </div>
-            <div class="hero-metric-divider" aria-hidden="true"></div>
-            <div class="hero-metric-item">
-              <strong>매체별 OTS</strong>
-              <span>유동인구 기반 노출 예측</span>
+            <h1>
+              감으로 진행되는 옥외광고에,<br />
+              <span class="text-accent">데이터 기반</span> 미디어 플래닝을
+            </h1>
+            <p class="hero-desc">
+              DOOH·빌보드·교통 등 매체 정보 데이터와 유동인구 지표를 하나로
+              통합했습니다.
+              <br />표준화된 통합 지표인
+              <span class="text-accent">OOHINDEX</span>를 활용해 <br />캠페인
+              목표에 맞는 최적 미디어 믹스를 몇 분 만에 찾아낼 수 있습니다.
+            </p>
+
+            <div class="hero-cta-group">
+              <a href="#demo-request" class="btn btn-primary btn-lg">
+                무료 데모 신청하기
+                <svg
+                  width="18"
+                  height="18"
+                  viewBox="0 0 20 20"
+                  fill="none"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M4.5 10H15.5M15.5 10L11 5.5M15.5 10L11 14.5"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </a>
+              <a href="#features" class="btn btn-outline btn-lg">
+                핵심 기능 살펴보기
+              </a>
             </div>
-            <div class="hero-metric-divider" aria-hidden="true"></div>
-            <div class="hero-metric-item">
-              <strong>자동화된 보고서</strong>
-              <span>AI 기반 제안서 및 보고서</span>
+
+            <div class="hero-metrics" aria-label="플랫폼 핵심 가치 지표">
+              <div class="hero-metric-item">
+                <strong>지도 기반 매체 정보</strong>
+                <span>표준화 옥외 매체 DB</span>
+              </div>
+              <div class="hero-metric-divider" aria-hidden="true"></div>
+              <div class="hero-metric-item">
+                <strong>매체별 OTS</strong>
+                <span>유동인구 기반 노출 예측</span>
+              </div>
+              <div class="hero-metric-divider" aria-hidden="true"></div>
+              <div class="hero-metric-item">
+                <strong>자동화된 보고서</strong>
+                <span>AI 기반 제안서 및 보고서</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Hero Visual: 대시보드 스크린샷 이미지 영역 -->
+          <!-- 스크린샷 파일 경로: ./assets/dashboard-preview.png (파일명 변경 시 아래 src 수정) -->
+          <div
+            class="hero-visual"
+            aria-label="OOHLIB 미디어 플래닝 대시보드 미리보기"
+          >
+            <div class="dashboard-window">
+              <div class="window-topbar">
+                <div class="window-dots" aria-hidden="true">
+                  <span></span><span></span><span></span>
+                </div>
+                <div class="window-title">OOHLIB Media Planning Platform</div>
+                <span class="status-pill">Live Preview</span>
+              </div>
+
+              <div class="screenshot-frame">
+                <img
+                  src="./assets/dashboard-preview.png"
+                  alt="OOHLIB 데이터 기반 옥외광고 미디어 플래닝 대시보드 화면"
+                  class="dashboard-screenshot"
+                  onerror="
+                    this.hidden = true;
+                    this.nextElementSibling.hidden = false;
+                  "
+                />
+                <div class="screenshot-placeholder" hidden>
+                  <div class="placeholder-icon" aria-hidden="true">
+                    <svg width="32" height="32" viewBox="0 0 24 24" fill="none">
+                      <rect
+                        x="3"
+                        y="4"
+                        width="18"
+                        height="16"
+                        rx="2.5"
+                        stroke="#2563EB"
+                        stroke-width="1.7"
+                      />
+                      <circle cx="8.5" cy="9.5" r="1.5" fill="#2563EB" />
+                      <path
+                        d="M4.5 17L9.5 12.5L13 15.5L16 13L19.5 17"
+                        stroke="#2563EB"
+                        stroke-width="1.7"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      />
+                    </svg>
+                  </div>
+                  <strong>대시보드 스크린샷 영역</strong>
+                  <p>
+                    준비하신 스크린샷 이미지를
+                    <code>assets/dashboard-preview.png</code> 경로에 넣으면<br />
+                    이 영역에 자동으로 표시됩니다. (권장 비율 16:10 · 1280×800px
+                    이상)
+                  </p>
+                </div>
+              </div>
             </div>
           </div>
         </div>
+      </section>
 
-        <!-- Hero Visual: 대시보드 스크린샷 이미지 영역 -->
-        <!-- 스크린샷 파일 경로: ./assets/dashboard-preview.png (파일명 변경 시 아래 src 수정) -->
-        <div class="hero-visual" aria-label="OOHLIB 미디어 플래닝 대시보드 미리보기">
-          <div class="dashboard-window">
-            <div class="window-topbar">
-              <div class="window-dots" aria-hidden="true">
-                <span></span><span></span><span></span>
+      <!-- 커버리지 스트립 -->
+      <section class="coverage-strip" aria-label="지원 옥외 매체 카테고리">
+        <div class="container coverage-inner">
+          <div class="coverage-head">
+            <span class="coverage-label">OOHINDEX 지원 매체 카테고리</span>
+            <div class="coverage-legend" aria-label="구현 상태 범례">
+              <span class="legend-item ready"
+                ><span class="legend-dot" aria-hidden="true"></span>구현
+                완료</span
+              >
+              <span class="legend-item planned"
+                ><span class="legend-dot" aria-hidden="true"></span>구현
+                중</span
+              >
+            </div>
+          </div>
+          <!-- 상태 변경: class="status-ready" (구현 완료) / class="status-planned" (구현 중) -->
+          <ul class="coverage-tags">
+            <li class="status-ready">전광판(DOOH)</li>
+            <li class="status-ready">빌보드 · 야립</li>
+            <li class="status-ready">버스광고 · 버스쉘터</li>
+            <li class="status-ready">버스음성광고</li>
+            <li class="status-planned">지하철 역사 · 전동차</li>
+            <li class="status-planned">오피스 · 아파트 엘리베이터</li>
+            <li class="status-planned">공항 · KTX · 대형 쇼핑몰</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- 2. Problem -> Solution Section -->
+      <section class="section section-subtle" id="why-oohlib">
+        <div class="container">
+          <div class="section-header center">
+            <span class="section-tag">WHY OOHLIB</span>
+            <h2>왜 아직도 옥외광고는 감(感)으로 기획할까요?</h2>
+            <p>
+              디지털 광고는 클릭과 전환을 실시간으로 추적하지만,<br />
+              옥외광고 플래닝은 여전히 파편화된 매체 소개서와 주관적 경험에
+              머물러 있습니다.<br />
+              OOHLIB은 이 비효율을 데이터 기반의 AI 도구로 해결합니다.
+            </p>
+          </div>
+
+          <div class="comparison-grid">
+            <article class="compare-card">
+              <div class="compare-icon warn" aria-hidden="true">01</div>
+              <h3>제각각인 매체 정보</h3>
+              <p class="compare-before">
+                <strong>기존</strong><br />
+                매체사마다 고유 양식의 자료를 일일이 취합하고, 매체 위치와
+                정보를 수작업으로 정리해야 했습니다.
+              </p>
+              <div class="compare-after">
+                <span class="after-badge">OOHLIB 해결</span>
+                <p>
+                  지도 기반으로 표준화된 매체 정보와 가격, 추정 매체 효과를 한
+                  화면에서 즉시 비교합니다.
+                </p>
               </div>
-              <div class="window-title">OOHLIB Media Planning Platform</div>
-              <span class="status-pill">Live Preview</span>
+            </article>
+
+            <article class="compare-card">
+              <div class="compare-icon warn" aria-hidden="true">02</div>
+              <h3>객관적 기준 없는 매체 효과 추정</h3>
+              <p class="compare-before">
+                <strong>기존</strong><br />
+                “유동인구가 많은 핵심 사거리”라는 모호한 설명 외에 정량적인
+                도달·노출 근거가 부족했습니다.
+              </p>
+              <div class="compare-after">
+                <span class="after-badge">OOHLIB 해결</span>
+                <p>
+                  연령·성별 유동인구와 가시거리 등의 변수를 반영한 OOHINDEX를
+                  사용해 매체 효과를 산출합니다.
+                </p>
+              </div>
+            </article>
+
+            <article class="compare-card">
+              <div class="compare-icon warn" aria-hidden="true">03</div>
+              <h3>며칠씩 걸리는 미디어 믹스 &amp; 제안서</h3>
+              <p class="compare-before">
+                <strong>기존</strong><br />
+                브리프가 바뀔 때마다 지도 캡처, 매체 사진 정리, 견적 시트를
+                처음부터 다시 작성했습니다.
+              </p>
+              <div class="compare-after">
+                <span class="after-badge">OOHLIB 해결</span>
+                <p>
+                  목표에 맞춰 매체 조합을 즉시 재구성하고, 지도와 효과 정보가
+                  포함된 제안서를 자동으로 생성합니다.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. Core Features (Interactive Tabs) -->
+      <section class="section" id="features">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-tag">CORE CAPABILITIES</span>
+            <h2>
+              검색부터 시뮬레이션, 제안서 생성까지<br />하나의 데이터
+              워크플로우로
+            </h2>
+            <p>
+              미디어 플래너와 브랜드 마케터의 실무 흐름에 맞춰 4단계 핵심 기능을
+              설계했습니다.
+            </p>
+          </div>
+
+          <div class="features-layout">
+            <div
+              class="feature-tabs"
+              role="tablist"
+              aria-label="OOHLIB 핵심 기능 목록"
+            >
+              <button
+                type="button"
+                class="feature-tab is-active"
+                role="tab"
+                aria-selected="true"
+                aria-controls="panel-discovery"
+                id="tab-discovery"
+                data-feature="discovery"
+              >
+                <span class="tab-num">01</span>
+                <span class="tab-content">
+                  <strong>스마트 매체 탐색 &amp; 지역 필터링</strong>
+                  <span
+                    >성별, 연령대, 위치 반경, 매체 유형 등의 조건으로 최적
+                    매체를 지도 위에서 즉시 필터링</span
+                  >
+                </span>
+              </button>
+
+              <button
+                type="button"
+                class="feature-tab"
+                role="tab"
+                aria-selected="false"
+                aria-controls="panel-prediction"
+                id="tab-prediction"
+                data-feature="prediction"
+              >
+                <span class="tab-num">02</span>
+                <span class="tab-content">
+                  <strong>OOHINDEX 기반 매체 효과 예측</strong>
+                  <span
+                    >생활인구와 매체 가시성 계수를 활용한 OOHINDEX를 통해 매체
+                    효과를 산출</span
+                  >
+                </span>
+              </button>
+
+              <button
+                type="button"
+                class="feature-tab"
+                role="tab"
+                aria-selected="false"
+                aria-controls="panel-mix"
+                id="tab-mix"
+                data-feature="mix"
+              >
+                <span class="tab-num">03</span>
+                <span class="tab-content">
+                  <strong>지도 기반 미디어 믹스</strong>
+                  <span
+                    >지도 상에 표기된 매체 정보를 통해 캠페인 목적에 맞는 최적
+                    매체 조합 가능</span
+                  >
+                </span>
+              </button>
+
+              <button
+                type="button"
+                class="feature-tab"
+                role="tab"
+                aria-selected="false"
+                aria-controls="panel-export"
+                id="tab-export"
+                data-feature="export"
+              >
+                <span class="tab-num">04</span>
+                <span class="tab-content">
+                  <strong>AI 기반 원클릭 보고서</strong>
+                  <span
+                    >매체 제안이나 캠페인 진행 상황을 AI가 즉시 보고서로
+                    생성</span
+                  >
+                </span>
+              </button>
             </div>
 
-            <div class="screenshot-frame">
-              <img src="./assets/dashboard-preview.png" alt="OOHLIB 데이터 기반 옥외광고 미디어 플래닝 대시보드 화면"
-                class="dashboard-screenshot" onerror="this.hidden=true; this.nextElementSibling.hidden=false;" />
-              <div class="screenshot-placeholder" hidden>
-                <div class="placeholder-icon" aria-hidden="true">
-                  <svg width="32" height="32" viewBox="0 0 24 24" fill="none">
-                    <rect x="3" y="4" width="18" height="16" rx="2.5" stroke="#2563EB" stroke-width="1.7" />
-                    <circle cx="8.5" cy="9.5" r="1.5" fill="#2563EB" />
-                    <path d="M4.5 17L9.5 12.5L13 15.5L16 13L19.5 17" stroke="#2563EB" stroke-width="1.7"
-                      stroke-linecap="round" stroke-linejoin="round" />
-                  </svg>
+            <div class="feature-stage">
+              <!-- Panel 1 -->
+              <div
+                class="feature-panel is-active"
+                id="panel-discovery"
+                role="tabpanel"
+                aria-labelledby="tab-discovery"
+              >
+                <div class="panel-header">
+                  <span class="panel-badge">STEP 01 · SPATIAL DISCOVERY</span>
+                  <h3>원하는 상권과 타겟에 맞는 매체만 정확하게</h3>
+                  <p>
+                    행정동, 지하철 노선, 경쟁사 매장 반경 500m 등 공간 기준과
+                    2030 직장인 비중 등 오디언스 조건을 동시에 적용합니다.
+                  </p>
                 </div>
-                <strong>대시보드 스크린샷 영역</strong>
+                <div class="panel-mock">
+                  <div class="mock-filter-bar">
+                    <span class="filter-chip active">서울 강남구 · 서초구</span>
+                    <span class="filter-chip active"
+                      >25-39세 직장인 상위 20%</span
+                    >
+                    <span class="filter-chip">DOOH + 지하철</span>
+                    <span class="filter-chip">즉시 집행 가능</span>
+                  </div>
+                  <div class="mock-table">
+                    <div class="mock-row mock-head">
+                      <span>매체명</span>
+                      <span>유형</span>
+                      <span>일 예상 노출</span>
+                      <span>월 기준 단가</span>
+                    </div>
+                    <div class="mock-row">
+                      <span
+                        ><strong>강남대로 M스퀘어</strong
+                        ><small>강남역 11번 출구</small></span
+                      >
+                      <span><span class="tag-pill">대형 DOOH</span></span>
+                      <span>185,000회</span>
+                      <span>1,400만 원</span>
+                    </div>
+                    <div class="mock-row">
+                      <span
+                        ><strong>삼성역 코엑스 미디어타워</strong
+                        ><small>테헤란로 진입로</small></span
+                      >
+                      <span><span class="tag-pill">빌보드</span></span>
+                      <span>210,000회</span>
+                      <span>1,800만 원</span>
+                    </div>
+                    <div class="mock-row">
+                      <span
+                        ><strong>2호선 주요 환승 디지털포스터</strong
+                        ><small>강남·선릉·역삼 패키지</small></span
+                      >
+                      <span><span class="tag-pill teal">교통 매체</span></span>
+                      <span>320,000회</span>
+                      <span>950만 원</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Panel 2 -->
+              <div
+                class="feature-panel"
+                id="panel-prediction"
+                role="tabpanel"
+                aria-labelledby="tab-prediction"
+                hidden
+              >
+                <div class="panel-header">
+                  <span class="panel-badge">STEP 02 · EXPOSURE MODELING</span>
+                  <h3>단순 통행량이 아닌 ‘실제 가시 노출(OTS)’ 예측</h3>
+                  <p>
+                    보행·차량 속도, 조도, 시야각, 대기시간 보정값을 반영해
+                    매체별 실제 광고 접촉 가능성을 계산합니다.
+                  </p>
+                </div>
+                <div class="panel-mock">
+                  <div class="prediction-bars">
+                    <div class="pred-item">
+                      <div class="pred-meta">
+                        <strong>출근 피크 (08:00 - 10:00)</strong>
+                        <span>가시 접촉률 78% · 직장인 비중 71%</span>
+                      </div>
+                      <div class="progress-track lg">
+                        <div
+                          class="progress-fill blue"
+                          style="width: 78%"
+                        ></div>
+                      </div>
+                    </div>
+                    <div class="pred-item">
+                      <div class="pred-meta">
+                        <strong>점심·오후 (12:00 - 16:00)</strong>
+                        <span>가시 접촉률 64% · 유동 다변화</span>
+                      </div>
+                      <div class="progress-track lg">
+                        <div
+                          class="progress-fill teal"
+                          style="width: 64%"
+                        ></div>
+                      </div>
+                    </div>
+                    <div class="pred-item">
+                      <div class="pred-meta">
+                        <strong>퇴근·저녁 (18:00 - 22:00)</strong>
+                        <span>가시 접촉률 86% · 상권 체류 증가</span>
+                      </div>
+                      <div class="progress-track lg">
+                        <div
+                          class="progress-fill indigo"
+                          style="width: 86%"
+                        ></div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="mock-insight-box">
+                    <strong>데이터 인사이트</strong>
+                    <p>
+                      강남역 사거리 DOOH는 18~21시 정체 구간 보행·차량 체류시간
+                      증가로 일일 노출의 41%가 집중됩니다.
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Panel 3 -->
+              <div
+                class="feature-panel"
+                id="panel-mix"
+                role="tabpanel"
+                aria-labelledby="tab-mix"
+                hidden
+              >
+                <div class="panel-header">
+                  <span class="panel-badge">STEP 03 · MEDIA MIX OPTIMIZER</span>
+                  <h3>중복 노출은 줄이고, 유효 도달률은 극대화</h3>
+                  <p>
+                    고단가 랜드마크 1곳에 집중할지, 다수 생활권 매체로
+                    커버리지를 넓힐지 목표별 최적 배분안을 자동 제안합니다.
+                  </p>
+                </div>
+                <div class="panel-mock">
+                  <div class="mix-compare-cards">
+                    <div class="mix-option">
+                      <span class="opt-label">단일 매체 집중안</span>
+                      <strong>예상 도달 148만 명</strong>
+                      <span class="opt-sub">평균 빈도 8.4회 · CPM 4,050원</span>
+                    </div>
+                    <div class="mix-option recommended">
+                      <span class="opt-label">OOHLIB AI 최적 믹스 ✓</span>
+                      <strong>예상 도달 234만 명 (+58%)</strong>
+                      <span class="opt-sub">평균 빈도 5.1회 · CPM 2,890원</span>
+                    </div>
+                  </div>
+                  <div class="mock-insight-box">
+                    <strong>알고리즘 추천 사유</strong>
+                    <p>
+                      오피스 엘리베이터(주중 반복 노출)와 환승역 디지털
+                      포스터(광역 이동 동선)를 결합해 동일 예산으로 순 도달을
+                      58% 끌어올렸습니다.
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Panel 4 -->
+              <div
+                class="feature-panel"
+                id="panel-export"
+                role="tabpanel"
+                aria-labelledby="tab-export"
+                hidden
+              >
+                <div class="panel-header">
+                  <span class="panel-badge"
+                    >STEP 04 · INSTANT DECK &amp; SHEET</span
+                  >
+                  <h3>내부 보고 및 클라이언트 제안을 1분 만에</h3>
+                  <p>
+                    플래닝이 끝난 즉시 매체별 단가표, 권역 지도, 예상 성과 요약
+                    리포트를 PDF·엑셀 형식으로 내보낼 수 있습니다.
+                  </p>
+                </div>
+                <div class="panel-mock">
+                  <div class="export-preview">
+                    <div class="export-doc">
+                      <div class="doc-line title"></div>
+                      <div class="doc-grid">
+                        <div class="doc-box"><span>01. 캠페인 요약</span></div>
+                        <div class="doc-box"><span>02. 상권 지도</span></div>
+                        <div class="doc-box"><span>03. 예상 성과표</span></div>
+                        <div class="doc-box"><span>04. 세부 견적서</span></div>
+                      </div>
+                    </div>
+                    <div class="export-actions-mock">
+                      <span class="export-pill"
+                        >✓ 미디어 믹스 Excel (.xlsx)</span
+                      >
+                      <span class="export-pill"
+                        >✓ 클라이언트 제안서 (.pdf)</span
+                      >
+                      <span class="export-pill">✓ 공유 링크 생성</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. Data Engine Section -->
+      <section class="section section-subtle" id="data-engine">
+        <div class="container">
+          <div class="section-header center">
+            <span class="section-tag">DATA INTELLIGENCE</span>
+            <h2>
+              신뢰할 수 있는 옥외광고 의사결정을 만드는<br />다중 데이터 결합
+              엔진
+            </h2>
+            <p>
+              위치 정보와 유동인구, 대중교통 이용, 교통량 등 다각적 데이터를
+              교차 검증합니다.
+            </p>
+          </div>
+
+          <div class="engine-grid">
+            <article class="engine-card">
+              <div class="engine-icon">
+                <svg
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M12 21C16.9706 21 21 16.9706 21 12C21 7.02944 16.9706 3 12 3C7.02944 3 3 7.02944 3 12C3 16.9706 7.02944 21 12 21Z"
+                    stroke="#2563EB"
+                    stroke-width="1.8"
+                  />
+                  <path
+                    d="M12 7V12L15.5 14"
+                    stroke="#2563EB"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                  />
+                </svg>
+              </div>
+              <h3>시간대별 생활인구 데이터</h3>
+              <p>
+                성별·연령대, 위치별 생활 인구 특성을 시간대 단위로 반영합니다.
+              </p>
+            </article>
+
+            <article class="engine-card">
+              <div class="engine-icon">
+                <svg
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  aria-hidden="true"
+                >
+                  <rect
+                    x="3"
+                    y="5"
+                    width="18"
+                    height="12"
+                    rx="2"
+                    stroke="#2563EB"
+                    stroke-width="1.8"
+                  />
+                  <path
+                    d="M8 21H16M12 17V21"
+                    stroke="#2563EB"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                  />
+                </svg>
+              </div>
+              <h3>매체 가시성·환경 보정</h3>
+              <p>
+                화면 크기, 설치 높이, 시야 각도에 따른 가시거리 계수를
+                모델링합니다.
+              </p>
+            </article>
+
+            <article class="engine-card">
+              <div class="engine-icon">
+                <svg
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M4 17L9 12L13 15L20 7"
+                    stroke="#2563EB"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                  <path
+                    d="M16 7H20V11"
+                    stroke="#2563EB"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </div>
+              <h3>대중교통 데이터</h3>
+              <p>
+                각 지방자치단체가 제공하는 대중교통 이용 데이터를 활용해 교통
+                매체의 매체 효과를 추정합니다.
+              </p>
+            </article>
+
+            <article class="engine-card">
+              <div class="engine-icon">
+                <svg
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M12 3L4 7V12C4 16.5 7.4 20.6 12 21.5C16.6 20.6 20 16.5 20 12V7L12 3Z"
+                    stroke="#2563EB"
+                    stroke-width="1.8"
+                    stroke-linejoin="round"
+                  />
+                  <path
+                    d="M9 12L11 14L15 10"
+                    stroke="#2563EB"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </div>
+              <h3>최신 매체 정보 표준화</h3>
+              <p>
+                매체사별 상이한 제작 규격, 송출 시간 등 매체 정보를 상시
+                업데이트합니다.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. Use Cases Section -->
+      <section class="section" id="use-cases">
+        <div class="container">
+          <div class="section-header center">
+            <span class="section-tag">USE CASES</span>
+            <h2>팀의 역할에 따라 달라지는 OOHLIB 활용법</h2>
+            <p>
+              인하우스 마케팅 팀부터 전문 미디어 대행사까지, 실무 목적에 맞게
+              바로 적용할 수 있습니다.
+            </p>
+          </div>
+
+          <div class="usecase-tabs" role="tablist" aria-label="활용 사례 선택">
+            <button
+              type="button"
+              class="uc-tab is-active"
+              role="tab"
+              aria-selected="true"
+              data-uc="agency"
+            >
+              대행사 · 미디어 랩
+            </button>
+            <button
+              type="button"
+              class="uc-tab"
+              role="tab"
+              aria-selected="false"
+              data-uc="media"
+            >
+              매체사
+            </button>
+            <button
+              type="button"
+              class="uc-tab"
+              role="tab"
+              aria-selected="false"
+              data-uc="local"
+            >
+              로컬 · 소상공인
+            </button>
+          </div>
+
+          <div class="usecase-card" id="usecaseCard">
+            <div class="usecase-info">
+              <span class="uc-role-badge" id="ucBadge">매체 담당자</span>
+              <h3 id="ucTitle">
+                “설득에 필요한 명확한 수치와 근거를 확보했습니다”
+              </h3>
+              <p id="ucDesc">
+                광고주 보고에 ‘왜 이 전광판과 버스노선을 선택했는지’에 대한 타겟
+                유동인구 데이터와 예상 CPM 근거를 지도 위에 한 눈에 표시해
+                캠페인 효과에 대한 설명력을 크게 높였습니다.
+              </p>
+              <ul class="uc-bullets" id="ucBullets">
+                <li>다른 매체와 동일한 GI · CPM 등 매체 효과 지표로 소통</li>
+                <li>성, 연령별 타겟에 맞춘 권역 배분</li>
+                <li>사전 시뮬레이션 기반 예산 효율성 극대화</li>
+              </ul>
+            </div>
+            <div class="usecase-stat-box">
+              <div class="uc-stat">
+                <span id="ucStat1Label">매체 효율성 지표 도입</span>
+                <strong id="ucStat1Value">CPM</strong>
+              </div>
+              <div class="uc-stat">
+                <span id="ucStat2Label">업무 효율성 향상</span>
+                <strong id="ucStat2Value">지도 기반 매체 검색</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. FAQ Section -->
+      <section class="section section-subtle" id="faq">
+        <div class="container faq-container">
+          <div class="section-header center">
+            <span class="section-tag">FAQ</span>
+            <h2>자주 묻는 질문</h2>
+            <p>
+              OOHLIB 도입과 플랫폼 이용에 대해 자주 문의하시는 내용을
+              정리했습니다.
+            </p>
+          </div>
+
+          <div class="faq-list" id="faqList">
+            <div class="faq-item">
+              <button type="button" class="faq-question" aria-expanded="true">
+                <span
+                  >OOHLIB은 플래닝만 지원하는 플랫폼인가요, 실제 매체 집행도
+                  가능한가요?</span
+                >
+                <span class="faq-icon" aria-hidden="true">+</span>
+              </button>
+              <div class="faq-answer">
                 <p>
-                  준비하신 스크린샷 이미지를 <code>assets/dashboard-preview.png</code> 경로에 넣으면<br />
-                  이 영역에 자동으로 표시됩니다. (권장 비율 16:10 · 1280×800px 이상)
+                  OOHLIB은 데이터 기반의 매체 탐색·효과 예측·미디어 믹스 설계를
+                  핵심으로 제공하며, 플래닝이 완료된 구좌는 연동된 파트너 매체사
+                  또는 전담 매니저를 통해 실제 집행 견적 확인 및 계약 연계까지
+                  지원합니다.
+                </p>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button type="button" class="faq-question" aria-expanded="false">
+                <span>최소 광고 예산 기준이 있나요?</span>
+                <span class="faq-icon" aria-hidden="true">+</span>
+              </button>
+              <div class="faq-answer" hidden>
+                <p>
+                  소규모 로컬 캠페인 부터 대형 DOOH 캠페인까지 예산 규모와
+                  무관하게 시뮬레이션 및 미디어 믹스 설계가 가능합니다.
+                </p>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button type="button" class="faq-question" aria-expanded="false">
+                <span
+                  >예상 노출(OTS)과 도달(Reach) 수치는 어떤 데이터로
+                  산출되나요?</span
+                >
+                <span class="faq-icon" aria-hidden="true">+</span>
+              </button>
+              <div class="faq-answer" hidden>
+                <p>
+                  공공 생활 인구 통계, 대중교통 승하차 데이터에 매체별
+                  크기·각도·평균 시인 거리 등 가시성 보정 모델을 결합해
+                  산출합니다. (추가 상용 데이터 연결 예정)
+                </p>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button type="button" class="faq-question" aria-expanded="false">
+                <span
+                  >대행사에서도 자사 제안서 양식에 맞춰 활용할 수 있나요?</span
+                >
+                <span class="faq-icon" aria-hidden="true">+</span>
+              </button>
+              <div class="faq-answer" hidden>
+                <p>
+                  네. 산출된 매체 리스트, 권역 지도, 예상 성과표는 범용
+                  엑셀(.xlsx) 및 PDF 리포트로 내보낼 수 있어 대행사 고유의
+                  제안서 템플릿에 손쉽게 반영하실 수 있습니다.
                 </p>
               </div>
             </div>
           </div>
         </div>
-      </div>
-    </section>
+      </section>
 
-    <!-- 커버리지 스트립 -->
-    <section class="coverage-strip" aria-label="지원 옥외 매체 카테고리">
-      <div class="container coverage-inner">
-        <div class="coverage-head">
-          <span class="coverage-label">OOHINDEX 지원 매체 카테고리</span>
-          <div class="coverage-legend" aria-label="구현 상태 범례">
-            <span class="legend-item ready"><span class="legend-dot" aria-hidden="true"></span>구현 완료</span>
-            <span class="legend-item planned"><span class="legend-dot" aria-hidden="true"></span>구현 중</span>
-          </div>
-        </div>
-        <!-- 상태 변경: class="status-ready" (구현 완료) / class="status-planned" (구현 중) -->
-        <ul class="coverage-tags">
-          <li class="status-ready">전광판(DOOH)</li>
-          <li class="status-ready">빌보드 · 야립</li>
-          <li class="status-ready">버스광고 · 버스쉘터</li>
-          <li class="status-ready">버스음성광고</li>
-          <li class="status-planned">지하철 역사 · 전동차</li>
-          <li class="status-planned">오피스 · 아파트 엘리베이터</li>
-          <li class="status-planned">공항 · KTX · 대형 쇼핑몰</li>
-        </ul>
-      </div>
-    </section>
-
-    <!-- 2. Problem -> Solution Section -->
-    <section class="section section-subtle" id="why-oohlib">
-      <div class="container">
-        <div class="section-header center">
-          <span class="section-tag">WHY OOHLIB</span>
-          <h2>왜 아직도 옥외광고는 감(感)으로 기획할까요?</h2>
-          <p>
-            디지털 광고는 클릭과 전환을 실시간으로 추적하지만,<br />
-            옥외광고 플래닝은 여전히 파편화된 매체 소개서와 주관적 경험에 머물러 있습니다.<br />
-            OOHLIB은 이 비효율을 데이터 기반의 AI 도구로 해결합니다.
-          </p>
-        </div>
-
-        <div class="comparison-grid">
-          <article class="compare-card">
-            <div class="compare-icon warn" aria-hidden="true">01</div>
-            <h3>제각각인 매체 정보</h3>
-            <p class="compare-before">
-              <strong>기존</strong><br /> 매체사마다 고유 양식의 자료를 일일이 취합하고, 매체 위치와 정보를 수작업으로 정리해야 했습니다.
+      <!-- 8. Bottom CTA & Demo Request Form -->
+      <section class="section section-cta" id="demo-request">
+        <div class="container cta-grid">
+          <div class="cta-copy">
+            <span class="section-tag">GET STARTED</span>
+            <h2>다음 옥외 캠페인,<br />OOHLIB으로 먼저 시뮬레이션해 보세요</h2>
+            <p>
+              도입 문의를 남겨주시면 담당 팀이 귀사의 업종·타겟 권역에 맞춘
+              라이브 플랫폼 데모와 맞춤형 샘플 미디어 믹스를 안내해 드립니다.
             </p>
-            <div class="compare-after">
-              <span class="after-badge">OOHLIB 해결</span>
-              <p>지도 기반으로 표준화된 매체 정보와 가격, 추정 매체 효과를 한 화면에서 즉시 비교합니다.</p>
-            </div>
-          </article>
-
-          <article class="compare-card">
-            <div class="compare-icon warn" aria-hidden="true">02</div>
-            <h3>객관적 기준 없는 매체 효과 추정</h3>
-            <p class="compare-before">
-              <strong>기존</strong><br /> “유동인구가 많은 핵심 사거리”라는 모호한 설명 외에 정량적인 도달·노출 근거가 부족했습니다.
-            </p>
-            <div class="compare-after">
-              <span class="after-badge">OOHLIB 해결</span>
-              <p>연령·성별 유동인구와 가시거리 등의 변수를 반영한 OOHINDEX를 사용해 매체 효과를 산출합니다.</p>
-            </div>
-          </article>
-
-          <article class="compare-card">
-            <div class="compare-icon warn" aria-hidden="true">03</div>
-            <h3>며칠씩 걸리는 미디어 믹스 &amp; 제안서</h3>
-            <p class="compare-before">
-              <strong>기존</strong><br /> 브리프가 바뀔 때마다 지도 캡처, 매체 사진 정리, 견적 시트를 처음부터 다시 작성했습니다.
-            </p>
-            <div class="compare-after">
-              <span class="after-badge">OOHLIB 해결</span>
-              <p>목표에 맞춰 매체 조합을 즉시 재구성하고, 지도와 효과 정보가 포함된 제안서를 자동으로 생성합니다.</p>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- 3. Core Features (Interactive Tabs) -->
-    <section class="section" id="features">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-tag">CORE CAPABILITIES</span>
-          <h2>검색부터 시뮬레이션, 제안서 생성까지<br />하나의 데이터 워크플로우로</h2>
-          <p>미디어 플래너와 브랜드 마케터의 실무 흐름에 맞춰 4단계 핵심 기능을 설계했습니다.</p>
-        </div>
-
-        <div class="features-layout">
-          <div class="feature-tabs" role="tablist" aria-label="OOHLIB 핵심 기능 목록">
-            <button type="button" class="feature-tab is-active" role="tab" aria-selected="true"
-              aria-controls="panel-discovery" id="tab-discovery" data-feature="discovery">
-              <span class="tab-num">01</span>
-              <span class="tab-content">
-                <strong>스마트 매체 탐색 &amp; 지역 필터링</strong>
-                <span>성별, 연령대, 위치 반경, 매체 유형 등의 조건으로 최적 매체를 지도 위에서 즉시 필터링</span>
-              </span>
-            </button>
-
-            <button type="button" class="feature-tab" role="tab" aria-selected="false" aria-controls="panel-prediction"
-              id="tab-prediction" data-feature="prediction">
-              <span class="tab-num">02</span>
-              <span class="tab-content">
-                <strong>OOHINDEX 기반 매체 효과 예측</strong>
-                <span>생활인구와 매체 가시성 계수를 활용한 OOHINDEX를 통해 매체 효과를 산출</span>
-              </span>
-            </button>
-
-            <button type="button" class="feature-tab" role="tab" aria-selected="false" aria-controls="panel-mix"
-              id="tab-mix" data-feature="mix">
-              <span class="tab-num">03</span>
-              <span class="tab-content">
-                <strong>지도 기반 미디어 믹스</strong>
-                <span>지도 상에 표기된 매체 정보를 통해 캠페인 목적에 맞는 최적 매체 조합 가능</span>
-              </span>
-            </button>
-
-            <button type="button" class="feature-tab" role="tab" aria-selected="false" aria-controls="panel-export"
-              id="tab-export" data-feature="export">
-              <span class="tab-num">04</span>
-              <span class="tab-content">
-                <strong>AI 기반 원클릭 보고서</strong>
-                <span>매체 제안이나 캠페인 진행 상황을 AI가 즉시 보고서로 생성</span>
-              </span>
-            </button>
-          </div>
-
-          <div class="feature-stage">
-            <!-- Panel 1 -->
-            <div class="feature-panel is-active" id="panel-discovery" role="tabpanel" aria-labelledby="tab-discovery">
-              <div class="panel-header">
-                <span class="panel-badge">STEP 01 · SPATIAL DISCOVERY</span>
-                <h3>원하는 상권과 타겟에 맞는 매체만 정확하게</h3>
-                <p>행정동, 지하철 노선, 경쟁사 매장 반경 500m 등 공간 기준과 2030 직장인 비중 등 오디언스 조건을 동시에 적용합니다.</p>
-              </div>
-              <div class="panel-mock">
-                <div class="mock-filter-bar">
-                  <span class="filter-chip active">서울 강남구 · 서초구</span>
-                  <span class="filter-chip active">25-39세 직장인 상위 20%</span>
-                  <span class="filter-chip">DOOH + 지하철</span>
-                  <span class="filter-chip">즉시 집행 가능</span>
-                </div>
-                <div class="mock-table">
-                  <div class="mock-row mock-head">
-                    <span>매체명</span>
-                    <span>유형</span>
-                    <span>일 예상 노출</span>
-                    <span>월 기준 단가</span>
-                  </div>
-                  <div class="mock-row">
-                    <span><strong>강남대로 M스퀘어</strong><small>강남역 11번 출구</small></span>
-                    <span><span class="tag-pill">대형 DOOH</span></span>
-                    <span>185,000회</span>
-                    <span>1,400만 원</span>
-                  </div>
-                  <div class="mock-row">
-                    <span><strong>삼성역 코엑스 미디어타워</strong><small>테헤란로 진입로</small></span>
-                    <span><span class="tag-pill">빌보드</span></span>
-                    <span>210,000회</span>
-                    <span>1,800만 원</span>
-                  </div>
-                  <div class="mock-row">
-                    <span><strong>2호선 주요 환승 디지털포스터</strong><small>강남·선릉·역삼 패키지</small></span>
-                    <span><span class="tag-pill teal">교통 매체</span></span>
-                    <span>320,000회</span>
-                    <span>950만 원</span>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            <!-- Panel 2 -->
-            <div class="feature-panel" id="panel-prediction" role="tabpanel" aria-labelledby="tab-prediction" hidden>
-              <div class="panel-header">
-                <span class="panel-badge">STEP 02 · EXPOSURE MODELING</span>
-                <h3>단순 통행량이 아닌 ‘실제 가시 노출(OTS)’ 예측</h3>
-                <p>보행·차량 속도, 조도, 시야각, 대기시간 보정값을 반영해 매체별 실제 광고 접촉 가능성을 계산합니다.</p>
-              </div>
-              <div class="panel-mock">
-                <div class="prediction-bars">
-                  <div class="pred-item">
-                    <div class="pred-meta">
-                      <strong>출근 피크 (08:00 - 10:00)</strong>
-                      <span>가시 접촉률 78% · 직장인 비중 71%</span>
-                    </div>
-                    <div class="progress-track lg">
-                      <div class="progress-fill blue" style="width: 78%"></div>
-                    </div>
-                  </div>
-                  <div class="pred-item">
-                    <div class="pred-meta">
-                      <strong>점심·오후 (12:00 - 16:00)</strong>
-                      <span>가시 접촉률 64% · 유동 다변화</span>
-                    </div>
-                    <div class="progress-track lg">
-                      <div class="progress-fill teal" style="width: 64%"></div>
-                    </div>
-                  </div>
-                  <div class="pred-item">
-                    <div class="pred-meta">
-                      <strong>퇴근·저녁 (18:00 - 22:00)</strong>
-                      <span>가시 접촉률 86% · 상권 체류 증가</span>
-                    </div>
-                    <div class="progress-track lg">
-                      <div class="progress-fill indigo" style="width: 86%"></div>
-                    </div>
-                  </div>
-                </div>
-                <div class="mock-insight-box">
-                  <strong>데이터 인사이트</strong>
-                  <p>강남역 사거리 DOOH는 18~21시 정체 구간 보행·차량 체류시간 증가로 일일 노출의 41%가 집중됩니다.</p>
-                </div>
-              </div>
-            </div>
-
-            <!-- Panel 3 -->
-            <div class="feature-panel" id="panel-mix" role="tabpanel" aria-labelledby="tab-mix" hidden>
-              <div class="panel-header">
-                <span class="panel-badge">STEP 03 · MEDIA MIX OPTIMIZER</span>
-                <h3>중복 노출은 줄이고, 유효 도달률은 극대화</h3>
-                <p>고단가 랜드마크 1곳에 집중할지, 다수 생활권 매체로 커버리지를 넓힐지 목표별 최적 배분안을 자동 제안합니다.</p>
-              </div>
-              <div class="panel-mock">
-                <div class="mix-compare-cards">
-                  <div class="mix-option">
-                    <span class="opt-label">단일 매체 집중안</span>
-                    <strong>예상 도달 148만 명</strong>
-                    <span class="opt-sub">평균 빈도 8.4회 · CPM 4,050원</span>
-                  </div>
-                  <div class="mix-option recommended">
-                    <span class="opt-label">OOHLIB AI 최적 믹스 ✓</span>
-                    <strong>예상 도달 234만 명 (+58%)</strong>
-                    <span class="opt-sub">평균 빈도 5.1회 · CPM 2,890원</span>
-                  </div>
-                </div>
-                <div class="mock-insight-box">
-                  <strong>알고리즘 추천 사유</strong>
-                  <p>오피스 엘리베이터(주중 반복 노출)와 환승역 디지털 포스터(광역 이동 동선)를 결합해 동일 예산으로 순 도달을 58% 끌어올렸습니다.</p>
-                </div>
-              </div>
-            </div>
-
-            <!-- Panel 4 -->
-            <div class="feature-panel" id="panel-export" role="tabpanel" aria-labelledby="tab-export" hidden>
-              <div class="panel-header">
-                <span class="panel-badge">STEP 04 · INSTANT DECK &amp; SHEET</span>
-                <h3>내부 보고 및 클라이언트 제안을 1분 만에</h3>
-                <p>플래닝이 끝난 즉시 매체별 단가표, 권역 지도, 예상 성과 요약 리포트를 PDF·엑셀 형식으로 내보낼 수 있습니다.</p>
-              </div>
-              <div class="panel-mock">
-                <div class="export-preview">
-                  <div class="export-doc">
-                    <div class="doc-line title"></div>
-                    <div class="doc-grid">
-                      <div class="doc-box"><span>01. 캠페인 요약</span></div>
-                      <div class="doc-box"><span>02. 상권 지도</span></div>
-                      <div class="doc-box"><span>03. 예상 성과표</span></div>
-                      <div class="doc-box"><span>04. 세부 견적서</span></div>
-                    </div>
-                  </div>
-                  <div class="export-actions-mock">
-                    <span class="export-pill">✓ 미디어 믹스 Excel (.xlsx)</span>
-                    <span class="export-pill">✓ 클라이언트 제안서 (.pdf)</span>
-                    <span class="export-pill">✓ 공유 링크 생성</span>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 4. Data Engine Section -->
-    <section class="section section-subtle" id="data-engine">
-      <div class="container">
-        <div class="section-header center">
-          <span class="section-tag">DATA INTELLIGENCE</span>
-          <h2>신뢰할 수 있는 옥외광고 의사결정을 만드는<br />다중 데이터 결합 엔진</h2>
-          <p>위치 정보와 유동인구, 대중교통 이용, 교통량 등 다각적 데이터를 교차 검증합니다.</p>
-        </div>
-
-        <div class="engine-grid">
-          <article class="engine-card">
-            <div class="engine-icon">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-                <path
-                  d="M12 21C16.9706 21 21 16.9706 21 12C21 7.02944 16.9706 3 12 3C7.02944 3 3 7.02944 3 12C3 16.9706 7.02944 21 12 21Z"
-                  stroke="#2563EB" stroke-width="1.8" />
-                <path d="M12 7V12L15.5 14" stroke="#2563EB" stroke-width="1.8" stroke-linecap="round" />
-              </svg>
-            </div>
-            <h3>시간대별 생활인구 데이터</h3>
-            <p>성별·연령대, 위치별 생활 인구 특성을 시간대 단위로 반영합니다.</p>
-          </article>
-
-          <article class="engine-card">
-            <div class="engine-icon">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-                <rect x="3" y="5" width="18" height="12" rx="2" stroke="#2563EB" stroke-width="1.8" />
-                <path d="M8 21H16M12 17V21" stroke="#2563EB" stroke-width="1.8" stroke-linecap="round" />
-              </svg>
-            </div>
-            <h3>매체 가시성·환경 보정</h3>
-            <p>화면 크기, 설치 높이, 시야 각도에 따른 가시거리 계수를 모델링합니다.</p>
-          </article>
-
-          <article class="engine-card">
-            <div class="engine-icon">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-                <path d="M4 17L9 12L13 15L20 7" stroke="#2563EB" stroke-width="1.8" stroke-linecap="round"
-                  stroke-linejoin="round" />
-                <path d="M16 7H20V11" stroke="#2563EB" stroke-width="1.8" stroke-linecap="round"
-                  stroke-linejoin="round" />
-              </svg>
-            </div>
-            <h3>대중교통 데이터</h3>
-            <p>각 지방자치단체가 제공하는 대중교통 이용 데이터를 활용해 교통 매체의 매체 효과를 추정합니다.</p>
-          </article>
-
-          <article class="engine-card">
-            <div class="engine-icon">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-                <path d="M12 3L4 7V12C4 16.5 7.4 20.6 12 21.5C16.6 20.6 20 16.5 20 12V7L12 3Z" stroke="#2563EB"
-                  stroke-width="1.8" stroke-linejoin="round" />
-                <path d="M9 12L11 14L15 10" stroke="#2563EB" stroke-width="1.8" stroke-linecap="round"
-                  stroke-linejoin="round" />
-              </svg>
-            </div>
-            <h3>최신 매체 정보 표준화</h3>
-            <p>매체사별 상이한 제작 규격, 송출 시간 등 매체 정보를 상시 업데이트합니다.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- 5. Use Cases Section -->
-    <section class="section" id="use-cases">
-      <div class="container">
-        <div class="section-header center">
-          <span class="section-tag">USE CASES</span>
-          <h2>팀의 역할에 따라 달라지는 OOHLIB 활용법</h2>
-          <p>인하우스 마케팅 팀부터 전문 미디어 대행사까지, 실무 목적에 맞게 바로 적용할 수 있습니다.</p>
-        </div>
-
-        <div class="usecase-tabs" role="tablist" aria-label="활용 사례 선택">
-          <button type="button" class="uc-tab is-active" role="tab" aria-selected="true" data-uc="agency">대행사 · 미디어 랩</button>
-          <button type="button" class="uc-tab" role="tab" aria-selected="false" data-uc="media">매체사</button>
-          <button type="button" class="uc-tab" role="tab" aria-selected="false" data-uc="local">로컬 · 소상공인</button>
-        </div>
-
-        <div class="usecase-card" id="usecaseCard">
-          <div class="usecase-info">
-            <span class="uc-role-badge" id="ucBadge">매체 담당자</span>
-            <h3 id="ucTitle">“설득에 필요한 명확한 수치와 근거를 확보했습니다”</h3>
-            <p id="ucDesc">
-              광고주 보고에 ‘왜 이 전광판과 버스노선을 선택했는지’에 대한 타겟 유동인구 데이터와 예상 CPM 근거를
-              지도 위에 한 눈에 표시해 캠페인 효과에 대한 설명력을 크게 높였습니다.
-            </p>
-            <ul class="uc-bullets" id="ucBullets">
-              <li>다른 매체와 동일한 GI · CPM 등 매체 효과 지표로 소통</li>
-              <li>성, 연령별 타겟에 맞춘 권역 배분</li>
-              <li>사전 시뮬레이션 기반 예산 효율성 극대화</li>
+            <ul class="cta-checklist">
+              <li>실제 플랫폼 화면 기반 1:1 온라인 데모 (약 20분)</li>
+              <li>희망 캠페인 조건 기반 샘플 미디어 믹스 리포트 제공</li>
+              <li>도입 비용·엔터프라이즈 계정 구성 안내</li>
             </ul>
           </div>
-          <div class="usecase-stat-box">
-            <div class="uc-stat">
-              <span id="ucStat1Label">매체 효율성 지표 도입</span>
-              <strong id="ucStat1Value">CPM</strong>
-            </div>
-            <div class="uc-stat">
-              <span id="ucStat2Label">업무 효율성 향상</span>
-              <strong id="ucStat2Value">지도 기반 매체 검색</strong>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
 
-    <!-- 6. FAQ Section -->
-    <section class="section section-subtle" id="faq">
-      <div class="container faq-container">
-        <div class="section-header center">
-          <span class="section-tag">FAQ</span>
-          <h2>자주 묻는 질문</h2>
-          <p>OOHLIB 도입과 플랫폼 이용에 대해 자주 문의하시는 내용을 정리했습니다.</p>
-        </div>
+          <div class="demo-form-card">
+            <form id="demoForm" novalidate>
+              <h3>도입 문의 및 데모 신청</h3>
 
-        <div class="faq-list" id="faqList">
-          <div class="faq-item">
-            <button type="button" class="faq-question" aria-expanded="true">
-              <span>OOHLIB은 플래닝만 지원하는 플랫폼인가요, 실제 매체 집행도 가능한가요?</span>
-              <span class="faq-icon" aria-hidden="true">+</span>
-            </button>
-            <div class="faq-answer">
-              <p>
-                OOHLIB은 데이터 기반의 매체 탐색·효과 예측·미디어 믹스 설계를 핵심으로 제공하며,
-                플래닝이 완료된 구좌는 연동된 파트너 매체사 또는 전담 매니저를 통해 실제 집행 견적 확인 및 계약 연계까지 지원합니다.
-              </p>
-            </div>
-          </div>
-
-          <div class="faq-item">
-            <button type="button" class="faq-question" aria-expanded="false">
-              <span>최소 광고 예산 기준이 있나요?</span>
-              <span class="faq-icon" aria-hidden="true">+</span>
-            </button>
-            <div class="faq-answer" hidden>
-              <p>
-                소규모 로컬 캠페인(수백만 원 단위 엘리베이터·버스 쉘터 패키지)부터 전국 단위 대형 DOOH 캠페인까지
-                예산 규모와 무관하게 시뮬레이션 및 미디어 믹스 설계가 가능합니다.
-              </p>
-            </div>
-          </div>
-
-          <div class="faq-item">
-            <button type="button" class="faq-question" aria-expanded="false">
-              <span>예상 노출(OTS)과 도달(Reach) 수치는 어떤 데이터로 산출되나요?</span>
-              <span class="faq-icon" aria-hidden="true">+</span>
-            </button>
-            <div class="faq-answer" hidden>
-              <p>
-                공공·민간 유동인구 통계, 도로 교통량, 대중교통 승하차 데이터에 매체별 크기·각도·평균 시인 거리 등
-                가시성 보정 모델을 결합해 산출합니다.
-              </p>
-            </div>
-          </div>
-
-          <div class="faq-item">
-            <button type="button" class="faq-question" aria-expanded="false">
-              <span>대행사에서도 자사 제안서 양식에 맞춰 활용할 수 있나요?</span>
-              <span class="faq-icon" aria-hidden="true">+</span>
-            </button>
-            <div class="faq-answer" hidden>
-              <p>
-                네. 산출된 매체 리스트, 권역 지도, 예상 성과표는 범용 엑셀(.xlsx) 및 PDF 리포트로 내보낼 수 있어
-                대행사 고유의 제안서 템플릿에 손쉽게 반영하실 수 있습니다.
-              </p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 8. Bottom CTA & Demo Request Form -->
-    <section class="section section-cta" id="demo-request">
-      <div class="container cta-grid">
-        <div class="cta-copy">
-          <span class="section-tag">GET STARTED</span>
-          <h2>다음 옥외 캠페인,<br />OOHLIB으로 먼저 시뮬레이션해 보세요</h2>
-          <p>
-            도입 문의를 남겨주시면 담당 팀이 귀사의 업종·타겟 권역에 맞춘 라이브 플랫폼 데모와
-            맞춤형 샘플 미디어 믹스를 안내해 드립니다.
-          </p>
-          <ul class="cta-checklist">
-            <li>실제 플랫폼 화면 기반 1:1 온라인 데모 (약 20분)</li>
-            <li>희망 캠페인 조건 기반 샘플 미디어 믹스 리포트 제공</li>
-            <li>도입 비용·엔터프라이즈 계정 구성 안내</li>
-          </ul>
-        </div>
-
-        <div class="demo-form-card">
-          <form id="demoForm" novalidate>
-            <h3>도입 문의 및 데모 신청</h3>
-
-            <div class="form-row">
-              <div class="form-field">
-                <label for="companyInput">회사 / 브랜드명 <span class="req">*</span></label>
-                <input type="text" id="companyInput" name="company" placeholder="예: 오오리브 코퍼레이션" required />
-                <span class="field-error" id="companyError"></span>
+              <div class="form-row">
+                <div class="form-field">
+                  <label for="companyInput"
+                    >회사 / 브랜드명 <span class="req">*</span></label
+                  >
+                  <input
+                    type="text"
+                    id="companyInput"
+                    name="company"
+                    placeholder="예: 회사 or 상호 or 브랜드명"
+                    required
+                  />
+                  <span class="field-error" id="companyError"></span>
+                </div>
+                <div class="form-field">
+                  <label for="nameInput"
+                    >담당자명 / 직함 <span class="req">*</span></label
+                  >
+                  <input
+                    type="text"
+                    id="nameInput"
+                    name="name"
+                    placeholder="예: 김민수 매니저"
+                    required
+                  />
+                  <span class="field-error" id="nameError"></span>
+                </div>
               </div>
-              <div class="form-field">
-                <label for="nameInput">담당자명 / 직함 <span class="req">*</span></label>
-                <input type="text" id="nameInput" name="name" placeholder="예: 김민수 매니저" required />
-                <span class="field-error" id="nameError"></span>
+
+              <div class="form-row">
+                <div class="form-field">
+                  <label for="emailInput"
+                    >업무용 이메일 <span class="req">*</span></label
+                  >
+                  <input
+                    type="email"
+                    id="emailInput"
+                    name="email"
+                    placeholder="name@company.com"
+                    required
+                  />
+                  <span class="field-error" id="emailError"></span>
+                </div>
+                <div class="form-field">
+                  <label for="phoneInput">연락처</label>
+                  <input
+                    type="tel"
+                    id="phoneInput"
+                    name="phone"
+                    placeholder="010-0000-0000"
+                  />
+                </div>
               </div>
-            </div>
 
-            <div class="form-row">
               <div class="form-field">
-                <label for="emailInput">업무용 이메일 <span class="req">*</span></label>
-                <input type="email" id="emailInput" name="email" placeholder="name@company.com" required />
-                <span class="field-error" id="emailError"></span>
+                <label for="planContextInput"
+                  >관심 권역 / 예상 예산 및 문의 내용</label
+                >
+                <textarea
+                  id="planContextInput"
+                  name="notes"
+                  rows="3"
+                  placeholder="예: 강남·성수 권역 신제품 론칭 캠페인(월 3,000만 원 규모) 플래닝 데모 희망"
+                ></textarea>
               </div>
-              <div class="form-field">
-                <label for="phoneInput">연락처</label>
-                <input type="tel" id="phoneInput" name="phone" placeholder="010-0000-0000" />
-              </div>
+
+              <label class="checkbox-field">
+                <input type="checkbox" id="privacyCheck" required />
+                <span
+                  >개인정보 수집 및 데모 안내 연락에 동의합니다.
+                  <span class="req">*</span></span
+                >
+              </label>
+              <span class="field-error" id="privacyError"></span>
+
+              <button
+                type="submit"
+                class="btn btn-primary btn-lg btn-block"
+                id="submitDemoBtn"
+              >
+                신청하기
+              </button>
+            </form>
+
+            <!-- 제출 완료 상태 (프론트엔드 피드백) -->
+            <div class="form-success" id="formSuccess" hidden>
+              <div class="success-icon" aria-hidden="true">✓</div>
+              <h3>데모 신청이 정상적으로 접수되었습니다</h3>
+              <p id="successSummary">
+                입력해 주신 연락처로 담당 매니저가 영업일 기준 1일 이내에
+                안내드리겠습니다.
+              </p>
+              <button
+                type="button"
+                class="btn btn-outline btn-sm"
+                id="resetDemoFormBtn"
+              >
+                추가 문의 작성하기
+              </button>
             </div>
-
-            <div class="form-field">
-              <label for="planContextInput">관심 권역 / 예상 예산 및 문의 내용</label>
-              <textarea id="planContextInput" name="notes" rows="3"
-                placeholder="예: 강남·성수 권역 신제품 론칭 캠페인(월 3,000만 원 규모) 플래닝 데모 희망"></textarea>
-            </div>
-
-            <label class="checkbox-field">
-              <input type="checkbox" id="privacyCheck" required />
-              <span>개인정보 수집 및 데모 안내 연락에 동의합니다. <span class="req">*</span></span>
-            </label>
-            <span class="field-error" id="privacyError"></span>
-
-            <button type="submit" class="btn btn-primary btn-lg btn-block" id="submitDemoBtn">
-              무료 데모 신청 완료하기
-            </button>
-          </form>
-
-          <!-- 제출 완료 상태 (프론트엔드 피드백) -->
-          <div class="form-success" id="formSuccess" hidden>
-            <div class="success-icon" aria-hidden="true">✓</div>
-            <h3>데모 신청이 정상적으로 접수되었습니다</h3>
-            <p id="successSummary">
-              입력해 주신 연락처로 담당 매니저가 영업일 기준 1일 이내에 안내드리겠습니다.
-            </p>
-            <button type="button" class="btn btn-outline btn-sm" id="resetDemoFormBtn">
-              추가 문의 작성하기
-            </button>
           </div>
         </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div class="footer-brand">
+          <a href="#top" class="brand">
+            <span class="brand-mark" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 28 28" fill="none">
+                <rect
+                  x="2"
+                  y="2"
+                  width="24"
+                  height="24"
+                  rx="7"
+                  fill="#2563EB"
+                />
+                <circle
+                  cx="11.5"
+                  cy="12"
+                  r="4.5"
+                  stroke="#FFFFFF"
+                  stroke-width="2.2"
+                />
+                <path
+                  d="M18 9V19H21.5"
+                  stroke="#93C5FD"
+                  stroke-width="2.2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </span>
+            <span class="brand-text">OOHLIB</span>
+          </a>
+          <p>데이터 기반 옥외 매체 미디어 플래닝 플랫폼</p>
+        </div>
+
+        <div class="footer-links">
+          <a href="#why-oohlib">서비스 소개</a>
+          <a href="#features">핵심 기능</a>
+          <a href="#data-engine">데이터 엔진</a>
+          <a href="#faq">FAQ</a>
+          <a href="#demo-request">도입 문의</a>
+        </div>
+
+        <div class="footer-meta">
+          <span>contact@oohlib.io</span>
+          <span>© 2026 OOHLIB. All rights reserved.</span>
+        </div>
       </div>
-    </section>
-  </main>
+    </footer>
 
-  <!-- Footer -->
-  <footer class="site-footer">
-    <div class="container footer-inner">
-      <div class="footer-brand">
-        <a href="#top" class="brand">
-          <span class="brand-mark" aria-hidden="true">
-            <svg width="24" height="24" viewBox="0 0 28 28" fill="none">
-              <rect x="2" y="2" width="24" height="24" rx="7" fill="#2563EB" />
-              <circle cx="11.5" cy="12" r="4.5" stroke="#FFFFFF" stroke-width="2.2" />
-              <path d="M18 9V19H21.5" stroke="#93C5FD" stroke-width="2.2" stroke-linecap="round"
-                stroke-linejoin="round" />
-            </svg>
-          </span>
-          <span class="brand-text">OOHLIB</span>
-        </a>
-        <p>데이터 기반 옥외 매체 미디어 플래닝 플랫폼</p>
-      </div>
-
-      <div class="footer-links">
-        <a href="#why-oohlib">서비스 소개</a>
-        <a href="#features">핵심 기능</a>
-        <a href="#data-engine">데이터 엔진</a>
-        <a href="#faq">FAQ</a>
-        <a href="#demo-request">도입 문의</a>
-      </div>
-
-      <div class="footer-meta">
-        <span>contact@oohlib.io</span>
-        <span>© 2026 OOHLIB. All rights reserved.</span>
-      </div>
-    </div>
-  </footer>
-
-  <script src="./app.js?v=20261202"></script>
-</body>
-
+    <script src="./app.js?v=20261204"></script>
+  </body>
 </html>

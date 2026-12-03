@@ -697,8 +697,27 @@
 
       if (hasError) return;
 
+      const phone = document.getElementById("phoneInput").value.trim();
+      const context = document.getElementById("planContextInput").value.trim();
+
+      const GOOGLE_FORM_ACTION =
+        "https://docs.google.com/forms/d/e/1FAIpQLSehUDet-P0M1JlYGB3qw6Yl9iA5v_2GxH-xNqw5__JBoEVQ7g/formResponse";
+      const payload = new URLSearchParams();
+      payload.append("entry.721685737", company);
+      payload.append("entry.69243806", name);
+      payload.append("entry.971588544", email);
+      payload.append("entry.265469976", phone);
+      payload.append("entry.1063894179", context);
+
+      fetch(GOOGLE_FORM_ACTION, {
+        method: "POST",
+        mode: "no-cors",
+        headers: { "Content-Type": "application/x-www-form-urlencoded" },
+        body: payload.toString(),
+      }).catch(() => {});
+
       if (successSummary) {
-        successSummary.textContent = `${company} (${name} 님)의 데모 요청이 프론트엔드에 접수되었습니다. 안내 이메일(${email}) 기준으로 맞춤 리포트를 준비합니다.`;
+        successSummary.textContent = `${company} (${name} 님)의 데모 요청이 접수되었습니다. 안내 이메일(${email}) 기준으로 맞춤 리포트를 준비합니다.`;
       }
 
       demoForm.hidden = true;
