@@ -6,7 +6,7 @@
     <title>OOHLIB — 데이터 기반 옥외광고 미디어 플래닝 플랫폼</title>
     <meta
       name="description"
-      content="전국 옥외 매체 데이터와 생활인구 분석을 결합해 최적의 미디어 믹스와 예상 노출 성과를 설계하는 OOH 미디어 플래닝 플랫폼 OOHLIB."
+      content="옥외 매체 데이터와 생활인구 분석을 결합해 최적의 미디어 믹스와 예상 노출 성과를 설계하는 OOH 미디어 플래닝 플랫폼 OOHLIB."
     />
     <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
     <link
@@ -214,14 +214,14 @@
         <div class="container coverage-inner">
           <div class="coverage-head">
             <span class="coverage-label">OOHINDEX 지원 매체 카테고리</span>
-            <div class="coverage-legend" aria-label="구현 상태 범례">
+            <div class="coverage-legend" aria-label="지원 상태 범례">
               <span class="legend-item ready"
-                ><span class="legend-dot" aria-hidden="true"></span>구현
-                완료</span
+                ><span class="legend-dot" aria-hidden="true"></span>지원
+                중</span
               >
               <span class="legend-item planned"
-                ><span class="legend-dot" aria-hidden="true"></span>구현
-                중</span
+                ><span class="legend-dot" aria-hidden="true"></span>지원
+                예정</span
               >
             </div>
           </div>
@@ -275,7 +275,7 @@
               <h3>객관적 기준 없는 매체 효과 추정</h3>
               <p class="compare-before">
                 <strong>기존</strong><br />
-                “생활인구가 많은 핵심 사거리”라는 모호한 설명 외에 정량적인
+                “유동인구가 많은 핵심 사거리”라는 모호한 설명 외에 정량적인
                 도달·노출 근거가 부족했습니다.
               </p>
               <div class="compare-after">
@@ -379,8 +379,8 @@
                 <span class="tab-content">
                   <strong>지도 기반 미디어 믹스</strong>
                   <span
-                    >지도 상에 표기된 매체 정보를 통해 캠페인 목적에 맞는 최적
-                    매체 조합 가능</span
+                    >지도상에 표기된 매체 정보를 통해 캠페인 목적에 맞는 최적
+                    매체 조합 구성</span
                   >
                 </span>
               </button>
@@ -415,10 +415,10 @@
               >
                 <div class="panel-header">
                   <span class="panel-badge">STEP 01 · SPATIAL DISCOVERY</span>
-                  <h3>원하는 상권과 타겟에 맞는 매체만 정확하게</h3>
+                  <h3>원하는 타겟이 생활하는 지역을 지도 위에</h3>
                   <p>
-                    행정동, 지하철 노선, 경쟁사 매장 반경 500m 등 공간 기준과
-                    2030 직장인 비중 등 오디언스 조건을 동시에 적용합니다.
+                    타겟 오디언스가 많이 생활하는 지역을 지도상에 표시하고, 그
+                    지역에서 접촉 확률이 높은 매체를 찾아냅니다.
                   </p>
                 </div>
                 <div class="panel-mock">
@@ -453,10 +453,11 @@
               >
                 <div class="panel-header">
                   <span class="panel-badge">STEP 02 · EXPOSURE MODELING</span>
-                  <h3>단순 통행량이 아닌 ‘실제 가시 노출(OTS)’ 예측</h3>
+                  <h3>‘실제 가시 노출(OTS)’을 예측한 OOHINDEX</h3>
                   <p>
-                    보행·차량 속도, 조도, 시야각, 대기시간 보정값을 반영해
-                    매체별 실제 광고 접촉 가능성을 계산합니다.
+                    매체 주변 생활인구와 대중교통 이용 인원에 매체 크기·위치
+                    보정값을 반영해, 매체별 실제 광고 접촉 가능성을 기준으로
+                    노출을 추정합니다.
                   </p>
                 </div>
                 <div class="panel-mock">
@@ -490,18 +491,19 @@
                 hidden
               >
                 <div class="panel-header">
-                  <span class="panel-badge">STEP 03 · MEDIA MIX OPTIMIZER</span>
-                  <h3>중복 노출은 줄이고, 유효 도달률은 극대화</h3>
+                  <span class="panel-badge">STEP 03 · GEO-BASED MEDIA MIX</span>
+                  <h3>지도 위에 표시된 매체 도달 영역</h3>
                   <p>
-                    고단가 랜드마크 1곳에 집중할지, 다수 생활권 매체로
-                    커버리지를 넓힐지 목표별 최적 배분안을 자동 제안합니다.
+                    미디어 플랜에 포함된 매체의 커버리지와 예상 매체 효과를
+                    지도상에 표시해 플랜의 예상 효과를 명확하게 확인할 수
+                    있습니다.
                   </p>
                 </div>
                 <div class="panel-mock">
                   <!-- 스크린샷 파일 경로: ./assets/feature-mix.png (파일명 변경 시 아래 src 수정) -->
                   <img
                     src="./assets/feature-mix.png"
-                    alt="AI 예산 배분 및 미디어 믹스 화면"
+                    alt="지도 기반 미디어 믹스 및 매체 도달 영역 화면"
                     class="dashboard-screenshot"
                     onerror="
                       this.hidden = true;
@@ -531,10 +533,11 @@
                   <span class="panel-badge"
                     >STEP 04 · INSTANT DECK &amp; SHEET</span
                   >
-                  <h3>내부 보고 및 클라이언트 제안을 1분 만에</h3>
+                  <h3>기본 보고서와 제안서를 원클릭으로</h3>
                   <p>
-                    플래닝이 끝난 즉시 매체별 단가표, 권역 지도, 예상 성과 요약
-                    리포트를 PDF·엑셀 형식으로 내보낼 수 있습니다.
+                    플래닝이 끝난 즉시 미디어 믹스, 매체 정보, 권역 지도, 예상
+                    성과 요약 리포트를 PDF·파워포인트·엑셀 형식으로 내보낼 수
+                    있습니다.
                   </p>
                 </div>
                 <div class="panel-mock">
@@ -573,7 +576,7 @@
               엔진
             </h2>
             <p>
-              위치 정보와 생활인구, 대중교통 이용, 교통량 등 다각적 데이터를
+              위치 정보와 생활인구, 대중교통 이용 등 다각적 데이터를
               교차 검증합니다.
             </p>
           </div>
@@ -635,7 +638,7 @@
               </div>
               <h3>매체 가시성·환경 보정</h3>
               <p>
-                화면 크기, 설치 높이, 시야 각도에 따른 가시거리 계수를
+                화면 크기, 설치 높이, 시야 각도에 따른 가시성 계수를
                 모델링합니다.
               </p>
             </article>
@@ -698,8 +701,8 @@
               </div>
               <h3>최신 매체 정보 표준화</h3>
               <p>
-                매체사별 상이한 제작 규격, 송출 시간 등 매체 정보를 상시
-                업데이트합니다.
+                매체사별 상이한 제작 규격, 송출 시간 등 매체 정보를 표준화해
+                상시 업데이트합니다.
               </p>
             </article>
           </div>
@@ -713,7 +716,7 @@
             <span class="section-tag">USE CASES</span>
             <h2>모든 옥외 매체 관계자를 위한 OOHLIB 활용법</h2>
             <p>
-              대행사, 미디어 랩, 매체사 담당자는 물론 브랜드 마케팅 담당자 혹은
+              대행사, 미디어 랩, 매체사 담당자는 물론
               소상공인까지, 실무 목적에 맞게 바로 적용할 수 있습니다.
             </p>
           </div>
@@ -750,14 +753,16 @@
 
           <div class="usecase-card" id="usecaseCard">
             <div class="usecase-info">
-              <span class="uc-role-badge" id="ucBadge">대행사 미디어 플래너</span>
+              <span class="uc-role-badge" id="ucBadge"
+                >대행사 미디어 플래너</span
+              >
               <h3 id="ucTitle">
-                “설득에 필요한 명확한 수치와 근거를 확보했습니다”
+                설득에 필요한 명확한 수치와 근거를 확보할 수 있습니다
               </h3>
               <p id="ucDesc">
-                광고주 보고에 ‘왜 이 전광판과 버스노선을 선택했는지’에 대한 타겟
-                생활인구 데이터와 예상 CPM 근거를 지도 위에 한눈에 표시해
-                캠페인 효과에 대한 설명력을 크게 높였습니다.
+                광고주 보고 시 ‘왜 이 전광판과 버스노선을 선택했는지’에 대한 타겟
+                생활인구 데이터와 예상 CPM 근거를 지도 위에 한눈에 표시해 캠페인
+                효과에 대한 설명력을 높일 수 있습니다.
               </p>
               <ul class="uc-bullets" id="ucBullets">
                 <li>다른 매체와 동일한 GI·CPM 등 매체 효과 지표로 소통</li>
@@ -834,7 +839,7 @@
               <div class="faq-answer" hidden>
                 <p>
                   공공 생활인구 통계, 대중교통 승하차 데이터에 매체별
-                  크기·각도·평균 시인 거리 등 가시성 보정 모델을 결합해
+                  크기·설치 높이·시야 각도 등 가시성 보정 모델을 결합해
                   산출합니다. (추가 상용 데이터 연결 예정)
                 </p>
               </div>
@@ -850,7 +855,7 @@
               <div class="faq-answer" hidden>
                 <p>
                   네. 산출된 매체 리스트, 권역 지도, 예상 성과표는 범용
-                  엑셀(.xlsx) 및 PDF 리포트로 내보낼 수 있어 대행사 고유의
+                  엑셀(.xlsx)·파워포인트·PDF 리포트로 내보낼 수 있어 대행사 고유의
                   제안서 템플릿에 손쉽게 반영하실 수 있습니다.
                 </p>
               </div>
@@ -893,7 +898,7 @@
                     type="text"
                     id="companyInput"
                     name="company"
-                    placeholder="예: 회사 or 상호 or 브랜드명"
+                    placeholder="예: 회사명, 상호 또는 브랜드명"
                     required
                   />
                   <span class="field-error" id="companyError"></span>
@@ -971,7 +976,7 @@
             <!-- 제출 완료 상태 (프론트엔드 피드백) -->
             <div class="form-success" id="formSuccess" hidden>
               <div class="success-icon" aria-hidden="true">✓</div>
-              <h3>데모 신청이 정상적으로 접수되었습니다</h3>
+              <h3>문의가 정상적으로 접수되었습니다</h3>
               <p id="successSummary">
                 입력해 주신 연락처로 담당 매니저가 영업일 기준 1일 이내에
                 안내드리겠습니다.
@@ -1029,6 +1034,7 @@
           <a href="#why-oohlib">서비스 소개</a>
           <a href="#features">핵심 기능</a>
           <a href="#data-engine">데이터 엔진</a>
+          <a href="#use-cases">활용 사례</a>
           <a href="#faq">FAQ</a>
           <a href="#demo-request">도입 문의</a>
         </div>
@@ -1040,6 +1046,6 @@
       </div>
     </footer>
 
-    <script src="./app.js?v=20261204"></script>
+    <script src="./app.js?v=20261205"></script>
   </body>
 </html>
