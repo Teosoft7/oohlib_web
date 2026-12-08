@@ -5,6 +5,12 @@
 (function () {
   "use strict";
 
+  function trackEvent(eventName, params) {
+    if (typeof window.gtag === "function") {
+      window.gtag("event", eventName, params || {});
+    }
+  }
+
   /* ------------------------------------------------------------------------
      1. Mobile Drawer Navigation
      ------------------------------------------------------------------------ */
@@ -49,6 +55,9 @@
 
       tab.classList.add("is-active");
       tab.setAttribute("aria-selected", "true");
+      trackEvent("select_feature_tab", {
+        feature_name: tab.dataset.feature || targetId,
+      });
     });
   });
 
@@ -631,6 +640,10 @@
       if (ucStat1Value) ucStat1Value.textContent = data.stat1Value;
       if (ucStat2Label) ucStat2Label.textContent = data.stat2Label;
       if (ucStat2Value) ucStat2Value.textContent = data.stat2Value;
+
+      trackEvent("select_usecase_tab", {
+        usecase_role: tab.dataset.uc,
+      });
     });
   });
 
@@ -715,6 +728,10 @@
         headers: { "Content-Type": "application/x-www-form-urlencoded" },
         body: payload.toString(),
       }).catch(() => {});
+
+      trackEvent("generate_lead", {
+        form_id: "demoForm",
+      });
 
       if (successSummary) {
         successSummary.textContent = `${company} ${name} 님, 입력하신 이메일(${email})로 영업일 기준 1일 이내에 연락드리겠습니다.`;
