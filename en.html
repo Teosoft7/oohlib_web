@@ -1,0 +1,1062 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>OOHLIB — Data-Driven OOH Media Planning Platform</title>
+    <meta
+      name="description"
+      content="OOHLIB is a data-driven Out-of-Home (OOH) media planning platform that combines inventory data, hourly population, and public transit ridership to design optimal media mixes and forecast exposure."
+    />
+    <meta name="robots" content="index, follow, noai, noimageai" />
+    <meta name="googlebot" content="index, follow, noai, noimageai" />
+    <link rel="alternate" hreflang="ko" href="./index.html" />
+    <link rel="alternate" hreflang="en" href="./en.html" />
+    <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/variable/pretendardvariable.css"
+    />
+    <link rel="stylesheet" href="./styles.css?v=20261208" />
+    <!-- Google tag (gtag.js) -->
+    <script
+      async
+      src="https://www.googletagmanager.com/gtag/js?id=G-DMZ83ZRR64"
+    ></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag("js", new Date());
+      gtag("config", "G-DMZ83ZRR64");
+    </script>
+  </head>
+
+  <body>
+    <!-- Top Navigation -->
+    <header class="site-header" id="top">
+      <div class="container header-inner">
+        <a href="#top" class="brand" aria-label="Go to OOHLIB Home">
+          <span class="brand-mark" aria-hidden="true">
+            <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+              <rect x="2" y="2" width="24" height="24" rx="7" fill="#2563EB" />
+              <circle
+                cx="11.5"
+                cy="12"
+                r="4.5"
+                stroke="#FFFFFF"
+                stroke-width="2.2"
+              />
+              <path
+                d="M18 9V19H21.5"
+                stroke="#93C5FD"
+                stroke-width="2.2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+              <circle cx="11.5" cy="12" r="1.5" fill="#FFFFFF" />
+            </svg>
+          </span>
+          <span class="brand-text">OOHLIB</span>
+        </a>
+
+        <nav class="main-nav" aria-label="Primary Navigation">
+          <a href="#why-oohlib">Why OOHLIB</a>
+          <a href="#features">Core Features</a>
+          <a href="#data-engine">Data Engine</a>
+          <a href="#use-cases">Use Cases</a>
+          <a href="#faq">FAQ</a>
+        </nav>
+
+        <div class="header-actions">
+          <a
+            href="./index.html"
+            class="btn btn-ghost btn-sm lang-switch"
+            aria-label="한국어 페이지로 전환"
+            >KO</a
+          >
+          <a href="#demo-request" class="btn btn-primary btn-sm"
+            >Request a Demo</a
+          >
+          <button
+            type="button"
+            class="mobile-menu-btn"
+            id="mobileMenuBtn"
+            aria-label="Open menu"
+            aria-expanded="false"
+            aria-controls="mobileDrawer"
+          >
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Drawer Menu -->
+      <div class="mobile-drawer" id="mobileDrawer" hidden>
+        <nav class="mobile-nav" aria-label="Mobile Navigation">
+          <a href="#why-oohlib">Why OOHLIB</a>
+          <a href="#features">Core Features</a>
+          <a href="#data-engine">Data Engine</a>
+          <a href="#use-cases">Use Cases</a>
+          <a href="#faq">FAQ</a>
+          <a href="./index.html">한국어 (KO)</a>
+          <a href="#demo-request" class="btn btn-primary btn-block"
+            >Request a Demo</a
+          >
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <!-- 1. Hero Section -->
+      <section class="hero">
+        <div class="hero-bg-grid" aria-hidden="true"></div>
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <div class="eyebrow">
+              <span class="eyebrow-dot" aria-hidden="true"></span>
+              Data-Driven OOH Media Planning Platform
+            </div>
+            <h1>
+              Replace Guesswork in OOH with<br />
+              <span class="text-accent">Data-Driven</span> Media Planning
+            </h1>
+            <p class="hero-desc">
+              We've unified DOOH, billboard, and transit media data with foot traffic and ridership data in one place. With <span class="text-accent">OOHINDEX</span>, a standardized cross-media metric, you can find the optimal media mix for your campaign goals in minutes.
+            </p>
+
+            <div class="hero-cta-group">
+              <a href="#demo-request" class="btn btn-primary btn-lg">
+                Request a Demo
+                <svg
+                  width="18"
+                  height="18"
+                  viewBox="0 0 20 20"
+                  fill="none"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M4.5 10H15.5M15.5 10L11 5.5M15.5 10L11 14.5"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </a>
+              <a href="#features" class="btn btn-outline btn-lg">
+                Explore Core Features
+              </a>
+            </div>
+
+            <div class="hero-metrics" aria-label="Key Platform Value Metrics">
+              <div class="hero-metric-item">
+                <strong>Map-Based Inventory</strong>
+                <span>Standardized OOH Media DB</span>
+              </div>
+              <div class="hero-metric-divider" aria-hidden="true"></div>
+              <div class="hero-metric-item">
+                <strong>OTS by Media Unit</strong>
+                <span>Population-Based Exposure</span>
+              </div>
+              <div class="hero-metric-divider" aria-hidden="true"></div>
+              <div class="hero-metric-item">
+                <strong>Automated Reports</strong>
+                <span>AI-Powered Proposals &amp; Decks</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Hero Visual: Dashboard Screenshot -->
+          <div
+            class="hero-visual"
+            aria-label="OOHLIB Media Planning Dashboard Preview"
+          >
+            <div class="dashboard-window">
+              <div class="window-topbar">
+                <div class="window-dots" aria-hidden="true">
+                  <span></span><span></span><span></span>
+                </div>
+                <div class="window-title">OOHLIB Media Planning Platform</div>
+                <span class="status-pill">Live Preview</span>
+              </div>
+
+              <div class="screenshot-frame">
+                <img
+                  src="./assets/dashboard-preview.png"
+                  alt="OOHLIB data-driven OOH media planning dashboard screen"
+                  class="dashboard-screenshot"
+                  onerror="
+                    this.hidden = true;
+                    this.nextElementSibling.hidden = false;
+                  "
+                />
+                <div class="screenshot-placeholder" hidden>
+                  <div class="placeholder-icon" aria-hidden="true">
+                    <svg width="32" height="32" viewBox="0 0 24 24" fill="none">
+                      <rect
+                        x="3"
+                        y="4"
+                        width="18"
+                        height="16"
+                        rx="2.5"
+                        stroke="#2563EB"
+                        stroke-width="1.7"
+                      />
+                      <circle cx="8.5" cy="9.5" r="1.5" fill="#2563EB" />
+                      <path
+                        d="M4.5 17L9.5 12.5L13 15.5L16 13L19.5 17"
+                        stroke="#2563EB"
+                        stroke-width="1.7"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      />
+                    </svg>
+                  </div>
+                  <strong>Dashboard Screenshot Area</strong>
+                  <p>
+                    Place your screenshot image at
+                    <code>assets/dashboard-preview.png</code><br />
+                    to display it here automatically. (Recommended 16:10 ·
+                    1280×800px+)
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Coverage Strip -->
+      <section class="coverage-strip" aria-label="Supported OOH Media Categories">
+        <div class="container coverage-inner">
+          <div class="coverage-head">
+            <span class="coverage-label">OOHINDEX Supported Categories</span>
+            <div class="coverage-legend" aria-label="Availability Legend">
+              <span class="legend-item ready"
+                ><span class="legend-dot" aria-hidden="true"></span
+                >Available</span
+              >
+              <span class="legend-item planned"
+                ><span class="legend-dot" aria-hidden="true"></span>Coming
+                Soon</span
+              >
+            </div>
+          </div>
+          <ul class="coverage-tags">
+            <li class="status-ready">Digital Billboards (DOOH)</li>
+            <li class="status-ready">Static Billboards · Highway</li>
+            <li class="status-ready">Bus Ads · Bus Shelters</li>
+            <li class="status-ready">Bus Audio Ads</li>
+            <li class="status-planned">Subway Stations · Trains</li>
+            <li class="status-planned">Office · Residential Elevators</li>
+            <li class="status-planned">Airports · High-Speed Rail (KTX) · Mega Malls</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- 2. Problem -> Solution Section -->
+      <section class="section section-subtle" id="why-oohlib">
+        <div class="container">
+          <div class="section-header center">
+            <span class="section-tag">WHY OOHLIB</span>
+            <h2>Why is OOH planning still guesswork?</h2>
+            <p>
+              Digital advertising tracks clicks and conversions in real time, <br />
+              yet OOH media planning still relies on scattered media kits and personal experience.<br />
+              OOHLIB solves this with data-driven AI tools.
+            </p>
+          </div>
+
+          <div class="comparison-grid">
+            <article class="compare-card">
+              <div class="compare-icon warn" aria-hidden="true">01</div>
+              <h3>Fragmented Media Information</h3>
+              <p class="compare-before">
+                <strong>Before</strong><br />
+                Planners had to manually collect non-standard media kits from
+                each vendor and organize locations and specs by hand.
+              </p>
+              <div class="compare-after">
+                <span class="after-badge">with OOHLIB</span>
+                <p>
+                  Instantly compare standardized media specs, pricing, and
+                  estimated performance side by side on a single interactive map.
+                </p>
+              </div>
+            </article>
+
+            <article class="compare-card">
+              <div class="compare-icon warn" aria-hidden="true">02</div>
+              <h3>No Objective Standard for Media Impact</h3>
+              <p class="compare-before">
+                <strong>Before</strong><br />
+                Beyond vague claims like "a busy intersection with heavy foot traffic," there was little quantitative evidence of reach or impressions.
+              </p>
+              <div class="compare-after">
+                <span class="after-badge">with OOHLIB</span>
+                <p>
+                  Calculate media effectiveness using OOHINDEX, incorporating
+                  gender/age population data and visibility factors.
+                </p>
+              </div>
+            </article>
+
+            <article class="compare-card">
+              <div class="compare-icon warn" aria-hidden="true">03</div>
+              <h3>Days Spent on Media Mix &amp; Decks</h3>
+              <p class="compare-before">
+                <strong>Before</strong><br />
+                Every time a campaign brief changed, teams had to redo map
+                screenshots, media photos, and cost sheets from scratch.
+              </p>
+              <div class="compare-after">
+                <span class="after-badge">with OOHLIB</span>
+                <p>
+                  Reconfigure media combinations immediately for any goal and
+                  automatically generate proposals complete with maps and KPIs.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. Core Features (Interactive Tabs) -->
+      <section class="section" id="features">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-tag">CORE CAPABILITIES</span>
+            <h2>
+              From Discovery to Simulation and Proposals<br />in One Seamless
+              Data Workflow
+            </h2>
+            <p>
+              Designed around the real-world workflow of media planners and
+              brand marketers in four core steps.
+            </p>
+          </div>
+
+          <div class="features-layout">
+            <div
+              class="feature-tabs"
+              role="tablist"
+              aria-label="OOHLIB Core Capabilities"
+            >
+              <button
+                type="button"
+                class="feature-tab is-active"
+                role="tab"
+                aria-selected="true"
+                aria-controls="panel-discovery"
+                id="tab-discovery"
+                data-feature="discovery"
+              >
+                <span class="tab-num">01</span>
+                <span class="tab-content">
+                  <strong>Map-Based Media Discovery &amp; Spatial Filtering</strong>
+                  <span
+                    >Filter best-fit inventory on the map in seconds by gender,
+                    age group, radius, and media format</span
+                  >
+                </span>
+              </button>
+
+              <button
+                type="button"
+                class="feature-tab"
+                role="tab"
+                aria-selected="false"
+                aria-controls="panel-prediction"
+                id="tab-prediction"
+                data-feature="prediction"
+              >
+                <span class="tab-num">02</span>
+                <span class="tab-content">
+                  <strong>OOHINDEX Exposure &amp; Effect Modeling</strong>
+                  <span
+                    >Measure media effectiveness with OOHINDEX, combining hourly population and visibility coefficients</span
+                  >
+                </span>
+              </button>
+
+              <button
+                type="button"
+                class="feature-tab"
+                role="tab"
+                aria-selected="false"
+                aria-controls="panel-mix"
+                id="tab-mix"
+                data-feature="mix"
+              >
+                <span class="tab-num">03</span>
+                <span class="tab-content">
+                  <strong>Geo-Based Media Mix Planning</strong>
+                  <span
+                    >Build the best media mix for your campaign goals
+                    using spatial media intelligence</span
+                  >
+                </span>
+              </button>
+
+              <button
+                type="button"
+                class="feature-tab"
+                role="tab"
+                aria-selected="false"
+                aria-controls="panel-export"
+                id="tab-export"
+                data-feature="export"
+              >
+                <span class="tab-num">04</span>
+                <span class="tab-content">
+                  <strong>AI-Powered One-Click Reports</strong>
+                  <span
+                    >Instantly generate media proposals and campaign status
+                    reports with AI</span
+                  >
+                </span>
+              </button>
+            </div>
+
+            <div class="feature-stage">
+              <!-- Panel 1 -->
+              <div
+                class="feature-panel is-active"
+                id="panel-discovery"
+                role="tabpanel"
+                aria-labelledby="tab-discovery"
+              >
+                <div class="panel-header">
+                  <span class="panel-badge">STEP 01 · SPATIAL DISCOVERY</span>
+                  <h3>Visualize Where Your Target Audience Lives &amp; Moves</h3>
+                  <p>
+                    Highlight high-concentration zones for your target audience
+                    on the map and pinpoint inventory with the highest exposure potential.
+                  </p>
+                </div>
+                <div class="panel-mock">
+                  <img
+                    src="./assets/feature-discovery.png"
+                    alt="Map-based media discovery and spatial filtering screen"
+                    class="dashboard-screenshot"
+                    onerror="
+                      this.hidden = true;
+                      this.nextElementSibling.hidden = false;
+                    "
+                  />
+                  <div class="screenshot-placeholder" hidden>
+                    <strong>Screenshot Area</strong>
+                    <p>
+                      Place an image at
+                      <code>assets/feature-discovery.png</code><br />
+                      to display it here automatically.
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Panel 2 -->
+              <div
+                class="feature-panel"
+                id="panel-prediction"
+                role="tabpanel"
+                aria-labelledby="tab-prediction"
+                hidden
+              >
+                <div class="panel-header">
+                  <span class="panel-badge">STEP 02 · EXPOSURE MODELING</span>
+                  <h3>OOHINDEX: Predicting True Opportunity To See (OTS)</h3>
+                  <p>
+                    By applying size, height, and viewing-angle modifiers to
+                    surrounding population and transit ridership, OOHINDEX
+                    estimates realistic ad exposure.
+                  </p>
+                </div>
+                <div class="panel-mock">
+                  <img
+                    src="./assets/feature-prediction.png"
+                    alt="Population-based exposure and OOHINDEX modeling screen"
+                    class="dashboard-screenshot"
+                    onerror="
+                      this.hidden = true;
+                      this.nextElementSibling.hidden = false;
+                    "
+                  />
+                  <div class="screenshot-placeholder" hidden>
+                    <strong>Screenshot Area</strong>
+                    <p>
+                      Place an image at
+                      <code>assets/feature-prediction.png</code><br />
+                      to display it here automatically.
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Panel 3 -->
+              <div
+                class="feature-panel"
+                id="panel-mix"
+                role="tabpanel"
+                aria-labelledby="tab-mix"
+                hidden
+              >
+                <div class="panel-header">
+                  <span class="panel-badge">STEP 03 · GEO-BASED MEDIA MIX</span>
+                  <h3>See Every Unit's Coverage on the Map</h3>
+                  <p>
+                    Visualize the coverage footprint and projected performance
+                    of every unit in your media plan directly on the map.
+                  </p>
+                </div>
+                <div class="panel-mock">
+                  <img
+                    src="./assets/feature-mix.png"
+                    alt="Geo-based media mix and coverage footprint screen"
+                    class="dashboard-screenshot"
+                    onerror="
+                      this.hidden = true;
+                      this.nextElementSibling.hidden = false;
+                    "
+                  />
+                  <div class="screenshot-placeholder" hidden>
+                    <strong>Screenshot Area</strong>
+                    <p>
+                      Place an image at
+                      <code>assets/feature-mix.png</code><br />
+                      to display it here automatically.
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Panel 4 -->
+              <div
+                class="feature-panel"
+                id="panel-export"
+                role="tabpanel"
+                aria-labelledby="tab-export"
+                hidden
+              >
+                <div class="panel-header">
+                  <span class="panel-badge"
+                    >STEP 04 · INSTANT DECK &amp; SHEET</span
+                  >
+                  <h3>Proposals and Reports in a Single Click</h3>
+                  <p>
+                    As soon as planning is complete, export your media mix,
+                    inventory specs, trade-area maps, and KPI summaries to PDF,
+                    PowerPoint, or Excel.
+                  </p>
+                </div>
+                <div class="panel-mock">
+                  <img
+                    src="./assets/feature-export.png"
+                    alt="Automated report and proposal export screen"
+                    class="dashboard-screenshot"
+                    onerror="
+                      this.hidden = true;
+                      this.nextElementSibling.hidden = false;
+                    "
+                  />
+                  <div class="screenshot-placeholder" hidden>
+                    <strong>Screenshot Area</strong>
+                    <p>
+                      Place an image at
+                      <code>assets/feature-export.png</code><br />
+                      to display it here automatically.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. Data Engine Section -->
+      <section class="section section-subtle" id="data-engine">
+        <div class="container">
+          <div class="section-header center">
+            <span class="section-tag">DATA INTELLIGENCE</span>
+            <h2>
+              Multi-Layer Data Fusion Engine for<br />Reliable OOH Decisions
+            </h2>
+            <p>
+              We cross-validate spatial coordinates, hourly population, and public transit ridership data.
+            </p>
+          </div>
+
+          <div class="engine-grid">
+            <article class="engine-card">
+              <div class="engine-icon">
+                <svg
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M12 21C16.9706 21 21 16.9706 21 12C21 7.02944 16.9706 3 12 3C7.02944 3 3 7.02944 3 12C3 16.9706 7.02944 21 12 21Z"
+                    stroke="#2563EB"
+                    stroke-width="1.8"
+                  />
+                  <path
+                    d="M12 7V12L15.5 14"
+                    stroke="#2563EB"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                  />
+                </svg>
+              </div>
+              <h3>Hourly Population Data</h3>
+              <p>
+                Reflects demographic profiles by gender, age group, and location
+                on an hourly basis.
+              </p>
+            </article>
+
+            <article class="engine-card">
+              <div class="engine-icon">
+                <svg
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  aria-hidden="true"
+                >
+                  <rect
+                    x="3"
+                    y="5"
+                    width="18"
+                    height="12"
+                    rx="2"
+                    stroke="#2563EB"
+                    stroke-width="1.8"
+                  />
+                  <path
+                    d="M8 21H16M12 17V21"
+                    stroke="#2563EB"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                  />
+                </svg>
+              </div>
+              <h3>Visibility &amp; Environment Modeling</h3>
+              <p>
+                Models visibility coefficients based on screen size, mounting
+                height, and viewing angles.
+              </p>
+            </article>
+
+            <article class="engine-card">
+              <div class="engine-icon">
+                <svg
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M4 17L9 12L13 15L20 7"
+                    stroke="#2563EB"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                  <path
+                    d="M16 7H20V11"
+                    stroke="#2563EB"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </div>
+              <h3>Public Transit Ridership</h3>
+              <p>
+                Estimates transit media effectiveness using municipal public
+                transportation boarding and alighting data.
+              </p>
+            </article>
+
+            <article class="engine-card">
+              <div class="engine-icon">
+                <svg
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M12 3L4 7V12C4 16.5 7.4 20.6 12 21.5C16.6 20.6 20 16.5 20 12V7L12 3Z"
+                    stroke="#2563EB"
+                    stroke-width="1.8"
+                    stroke-linejoin="round"
+                  />
+                  <path
+                    d="M9 12L11 14L15 10"
+                    stroke="#2563EB"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </div>
+              <h3>Standardized Media Specs</h3>
+              <p>
+                Continuously updates and standardizes production specs, airing
+                schedules, and unit rates across media owners.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. Use Cases Section -->
+      <section class="section" id="use-cases">
+        <div class="container">
+          <div class="section-header center">
+            <span class="section-tag">USE CASES</span>
+            <h2>How OOHLIB Empowers Every OOH Workflow</h2>
+            <p>
+              From advertising agencies, media reps, and media owners to local
+              businesses—apply OOHLIB directly to your daily operations.
+            </p>
+          </div>
+
+          <div class="usecase-tabs" role="tablist" aria-label="Select Use Case">
+            <button
+              type="button"
+              class="uc-tab is-active"
+              role="tab"
+              aria-selected="true"
+              data-uc="agency"
+            >
+              Agencies · Media Reps
+            </button>
+            <button
+              type="button"
+              class="uc-tab"
+              role="tab"
+              aria-selected="false"
+              data-uc="media"
+            >
+              Media Owners
+            </button>
+            <button
+              type="button"
+              class="uc-tab"
+              role="tab"
+              aria-selected="false"
+              data-uc="local"
+            >
+              Local · SMBs
+            </button>
+          </div>
+
+          <div class="usecase-card" id="usecaseCard">
+            <div class="usecase-info">
+              <span class="uc-role-badge" id="ucBadge"
+                >Agency Media Planner</span
+              >
+              <h3 id="ucTitle">
+                Back Every Recommendation with Clear Metrics and Rationale
+              </h3>
+              <p id="ucDesc">
+                When reporting to clients on why specific digital billboards or
+                bus routes were selected, visualize target population data and
+                projected CPM directly on the map for persuasive storytelling.
+              </p>
+              <ul class="uc-bullets" id="ucBullets">
+                <li>
+                  Communicate with standardized media metrics like OOHINDEX and CPM
+                </li>
+                <li>
+                  Allocate zones tailored to target gender and age demographics
+                </li>
+                <li>Maximize budget efficiency through pre-campaign simulation</li>
+              </ul>
+            </div>
+            <div class="usecase-stat-box">
+              <div class="uc-stat">
+                <span id="ucStat1Label">Standard Efficiency Metric</span>
+                <strong id="ucStat1Value">CPM</strong>
+              </div>
+              <div class="uc-stat">
+                <span id="ucStat2Label">Workflow Acceleration</span>
+                <strong id="ucStat2Value">Map-Based Discovery</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. FAQ Section -->
+      <section class="section section-subtle" id="faq">
+        <div class="container faq-container">
+          <div class="section-header center">
+            <span class="section-tag">FAQ</span>
+            <h2>Frequently Asked Questions</h2>
+            <p>
+              Common questions about adopting and using the OOHLIB platform.
+            </p>
+          </div>
+
+          <div class="faq-list" id="faqList">
+            <div class="faq-item">
+              <button type="button" class="faq-question" aria-expanded="true">
+                <span
+                  >Does OOHLIB only support planning, or can we also book and
+                  execute media?</span
+                >
+                <span class="faq-icon" aria-hidden="true">+</span>
+              </button>
+              <div class="faq-answer">
+                <p>
+                  OOHLIB focuses on data-driven media discovery, effect
+                  forecasting, and media mix design, while also supporting quote
+                  verification and contract execution through our partner media
+                  owners and dedicated account managers.
+                </p>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button type="button" class="faq-question" aria-expanded="false">
+                <span>Is there a minimum ad budget requirement?</span>
+                <span class="faq-icon" aria-hidden="true">+</span>
+              </button>
+              <div class="faq-answer" hidden>
+                <p>
+                  No. From hyper-local campaigns to nationwide DOOH campaigns,
+                  you can simulate and design media mixes regardless of budget
+                  scale.
+                </p>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button type="button" class="faq-question" aria-expanded="false">
+                <span
+                  >What data sources are used to calculate estimated OTS and
+                  Reach?</span
+                >
+                <span class="faq-icon" aria-hidden="true">+</span>
+              </button>
+              <div class="faq-answer" hidden>
+                <p>
+                  We combine public hourly population statistics (de facto population) and transit
+                  boarding/alighting data with visibility calibration based on screen size, mounting height, and viewing angle. (Additional commercial datasets will be integrated
+                  soon.)
+                </p>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button type="button" class="faq-question" aria-expanded="false">
+                <span
+                  >Can agencies export data to fit their own proposal
+                  templates?</span
+                >
+                <span class="faq-icon" aria-hidden="true">+</span>
+              </button>
+              <div class="faq-answer" hidden>
+                <p>
+                  Yes. Media lists, area maps, and projected performance tables
+                  can be exported as standard Excel (.xlsx), PowerPoint, and PDF reports, making them easy to drop into your agency's own deck templates.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7. Bottom CTA & Demo Request Form -->
+      <section class="section section-cta" id="demo-request">
+        <div class="container cta-grid">
+          <div class="cta-copy">
+            <span class="section-tag">GET STARTED</span>
+            <h2>From New Campaign Planning to<br />In-Flight Campaign Audits</h2>
+            <p>
+              Preparing a new OOH campaign? Get a tailored media mix simulation.
+              Already running an active campaign? Receive a data-driven audit of
+              your current inventory's target fit and exposure efficiency.
+            </p>
+            <ul class="cta-checklist">
+              <li>
+                Sample media mix report tailored to your campaign conditions
+              </li>
+              <li>
+                OOHINDEX effectiveness &amp; diagnostic report for active
+                campaigns
+              </li>
+              <li>1:1 live online platform walkthrough (approx. 10 mins)</li>
+              <li>Onboarding consultation and service package guide</li>
+            </ul>
+          </div>
+
+          <div class="demo-form-card">
+            <form id="demoForm" novalidate>
+              <h3>Request a Demo</h3>
+
+              <div class="form-row">
+                <div class="form-field">
+                  <label for="companyInput"
+                    >Company / Brand <span class="req">*</span></label
+                  >
+                  <input
+                    type="text"
+                    id="companyInput"
+                    name="company"
+                    placeholder="e.g., Company or Brand Name"
+                    required
+                  />
+                  <span class="field-error" id="companyError"></span>
+                </div>
+                <div class="form-field">
+                  <label for="nameInput"
+                    >Name / Title <span class="req">*</span></label
+                  >
+                  <input
+                    type="text"
+                    id="nameInput"
+                    name="name"
+                    placeholder="e.g., Alex Kim, Marketing Manager"
+                    required
+                  />
+                  <span class="field-error" id="nameError"></span>
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-field">
+                  <label for="emailInput"
+                    >Work Email <span class="req">*</span></label
+                  >
+                  <input
+                    type="email"
+                    id="emailInput"
+                    name="email"
+                    placeholder="name@company.com"
+                    required
+                  />
+                  <span class="field-error" id="emailError"></span>
+                </div>
+                <div class="form-field">
+                  <label for="phoneInput">Phone</label>
+                  <input
+                    type="tel"
+                    id="phoneInput"
+                    name="phone"
+                    placeholder="+82 10-0000-0000"
+                  />
+                </div>
+              </div>
+
+              <div class="form-field">
+                <label for="planContextInput"
+                  >Target Areas / Budget &amp; Inquiry Details</label
+                >
+                <textarea
+                  id="planContextInput"
+                  name="notes"
+                  rows="3"
+                  placeholder="e.g., Gangnam & Seongsu product launch campaign (~KRW 30M/month) planning demo / Efficiency audit for active bus & DOOH campaign"
+                ></textarea>
+              </div>
+
+              <span class="field-error" id="privacyError"></span>
+
+              <button
+                type="submit"
+                class="btn btn-primary btn-lg btn-block"
+                id="submitDemoBtn"
+              >
+                Submit Inquiry
+              </button>
+            </form>
+
+            <!-- Submission Success State -->
+            <div class="form-success" id="formSuccess" hidden>
+              <div class="success-icon" aria-hidden="true">✓</div>
+              <h3>Your Inquiry Has Been Received</h3>
+              <p id="successSummary">
+                We'll get back to you within one business day.
+              </p>
+              <button
+                type="button"
+                class="btn btn-outline btn-sm"
+                id="resetDemoFormBtn"
+              >
+                Submit Another Inquiry
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div class="footer-brand">
+          <a href="#top" class="brand">
+            <span class="brand-mark" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 28 28" fill="none">
+                <rect
+                  x="2"
+                  y="2"
+                  width="24"
+                  height="24"
+                  rx="7"
+                  fill="#2563EB"
+                />
+                <circle
+                  cx="11.5"
+                  cy="12"
+                  r="4.5"
+                  stroke="#FFFFFF"
+                  stroke-width="2.2"
+                />
+                <path
+                  d="M18 9V19H21.5"
+                  stroke="#93C5FD"
+                  stroke-width="2.2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </span>
+            <span class="brand-text">OOHLIB</span>
+          </a>
+          <p>Data-Driven OOH Media Planning Platform</p>
+        </div>
+
+        <div class="footer-links">
+          <a href="#why-oohlib">Why OOHLIB</a>
+          <a href="#features">Core Features</a>
+          <a href="#data-engine">Data Engine</a>
+          <a href="#use-cases">Use Cases</a>
+          <a href="#faq">FAQ</a>
+          <a href="#demo-request">Contact</a>
+          <a href="./index.html">한국어</a>
+        </div>
+
+        <div class="footer-meta">
+          <span>thjeon@thedatalab.co.kr</span>
+          <span>© 2026 OOHLIB. All rights reserved.</span>
+        </div>
+      </div>
+    </footer>
+
+    <script src="./app.js?v=20261208"></script>
+  </body>
+</html>

@@ -562,7 +562,9 @@
   /* ------------------------------------------------------------------------
      4. Use Cases Persona Switcher
      ------------------------------------------------------------------------ */
-  const USE_CASES = {
+  const isEnglish = document.documentElement.lang === "en";
+
+  const USE_CASES_KO = {
     agency: {
       badge: "대행사 미디어 플래너",
       title: "설득에 필요한 명확한 수치와 근거를 확보할 수 있습니다",
@@ -605,8 +607,54 @@
       stat2Label: "복잡한 보고서 작성",
       stat2Value: "AI 기반 원클릭 작성",
     },
-
   };
+
+  const USE_CASES_EN = {
+    agency: {
+      badge: "Agency Media Planner",
+      title: "Back Every Recommendation with Clear Metrics and Rationale",
+      desc: "When reporting to clients on why specific digital billboards or bus routes were selected, visualize target population data and projected CPM directly on the map for persuasive storytelling.",
+      bullets: [
+        "Communicate with standardized media metrics like OOHINDEX and CPM",
+        "Allocate zones tailored to target gender and age demographics",
+        "Maximize budget efficiency through pre-campaign simulation",
+      ],
+      stat1Label: "Standard Efficiency Metric",
+      stat1Value: "CPM",
+      stat2Label: "Workflow Acceleration",
+      stat2Value: "Map-Based Discovery",
+    },
+    local: {
+      badge: "Local · SMBs",
+      title: "Easily Discover High-Impact Media Around Your Store",
+      desc: "Cut out wasteful wide-area impressions and handpick cost-effective media units right along your customers' local foot-traffic routes.",
+      bullets: [
+        "Radius-based inventory search around store locations",
+        "Media recommendations based on commute and weekend population patterns",
+        "Smart media selection backed by neighborhood audience analysis",
+      ],
+      stat1Label: "Store-Fit Inventory",
+      stat1Value: "Hyper-Local Search",
+      stat2Label: "Reduce Wasted Spend",
+      stat2Value: "Focused Local Reach",
+    },
+    media: {
+      badge: "Media Owners",
+      title: "Unlock Flexible Sales Strategies with Data-Driven Operations",
+      desc: "Move beyond spreadsheet-based inventory tracking and leverage media efficiency analytics to build sales packages tailored to diverse advertiser needs.",
+      bullets: [
+        "Real-time map filtering of standardized media specs and rates",
+        "Database-driven inventory & availability management (from booking to proof-of-play)",
+        "One-click AI generation of sales proposals and campaign reports",
+      ],
+      stat1Label: "Inventory & Availability Control",
+      stat1Value: "Database Management",
+      stat2Label: "Streamlined Reporting",
+      stat2Value: "One-Click AI Reports",
+    },
+  };
+
+  const USE_CASES = isEnglish ? USE_CASES_EN : USE_CASES_KO;
 
   const ucTabs = document.querySelectorAll(".uc-tab");
   const ucBadge = document.getElementById("ucBadge");
@@ -687,24 +735,33 @@
       const company = document.getElementById("companyInput").value.trim();
       const name = document.getElementById("nameInput").value.trim();
       const email = document.getElementById("emailInput").value.trim();
-      const privacyChecked = document.getElementById("privacyCheck").checked;
+      const privacyEl = document.getElementById("privacyCheck");
+      const privacyChecked = privacyEl ? privacyEl.checked : true;
 
       let hasError = false;
 
       if (!company) {
-        document.getElementById("companyError").textContent = "회사 또는 브랜드명을 입력해 주세요.";
+        document.getElementById("companyError").textContent = isEnglish
+          ? "Please enter your company or brand name."
+          : "회사 또는 브랜드명을 입력해 주세요.";
         hasError = true;
       }
       if (!name) {
-        document.getElementById("nameError").textContent = "담당자명을 입력해 주세요.";
+        document.getElementById("nameError").textContent = isEnglish
+          ? "Please enter your name."
+          : "담당자명을 입력해 주세요.";
         hasError = true;
       }
       if (!email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
-        document.getElementById("emailError").textContent = "유효한 업무용 이메일 주소를 입력해 주세요.";
+        document.getElementById("emailError").textContent = isEnglish
+          ? "Please enter a valid work email address."
+          : "유효한 업무용 이메일 주소를 입력해 주세요.";
         hasError = true;
       }
       if (!privacyChecked) {
-        document.getElementById("privacyError").textContent = "개인정보 수집 및 안내 동의가 필요합니다.";
+        document.getElementById("privacyError").textContent = isEnglish
+          ? "Please agree to the privacy policy."
+          : "개인정보 수집 및 안내 동의가 필요합니다.";
         hasError = true;
       }
 
@@ -731,10 +788,13 @@
 
       trackEvent("generate_lead", {
         form_id: "demoForm",
+        language: isEnglish ? "en" : "ko",
       });
 
       if (successSummary) {
-        successSummary.textContent = `${company} ${name} 님, 입력하신 이메일(${email})로 영업일 기준 1일 이내에 연락드리겠습니다.`;
+        successSummary.textContent = isEnglish
+          ? `Thank you, ${name} (${company}). We will contact you at ${email} within 1 business day.`
+          : `${company} ${name} 님, 입력하신 이메일(${email})로 영업일 기준 1일 이내에 연락드리겠습니다.`;
       }
 
       demoForm.hidden = true;
