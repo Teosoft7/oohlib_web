@@ -10,6 +10,16 @@
     />
     <meta name="robots" content="index, follow, noai, noimageai" />
     <meta name="googlebot" content="index, follow, noai, noimageai" />
+    <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml" />
+    <link rel="canonical" href="https://oohlib.thedatalab.co.kr/en.html" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="OOHLIB" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:title" content="OOHLIB — Data-Driven OOH Media Planning Platform" />
+    <meta property="og:description" content="OOHLIB is a data-driven Out-of-Home (OOH) media planning platform that combines inventory data, hourly population, and public transit ridership to design optimal media mixes and forecast exposure." />
+    <meta property="og:url" content="https://oohlib.thedatalab.co.kr/en.html" />
+    <meta property="og:image" content="https://oohlib.thedatalab.co.kr/assets/dashboard-preview.png" />
+    <meta name="twitter:card" content="summary_large_image" />
     <link rel="alternate" hreflang="ko" href="./index.html" />
     <link rel="alternate" hreflang="en" href="./en.html" />
     <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
@@ -17,7 +27,7 @@
       rel="stylesheet"
       href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/variable/pretendardvariable.css"
     />
-    <link rel="stylesheet" href="./styles.css?v=20261208" />
+    <link rel="stylesheet" href="./styles.css?v=20261219-2" />
     <!-- Google tag (gtag.js) -->
     <script
       async
@@ -64,6 +74,7 @@
         <nav class="main-nav" aria-label="Primary Navigation">
           <a href="#why-oohlib">Why OOHLIB</a>
           <a href="#features">Core Features</a>
+          <a href="#media-guides">Media Guides</a>
           <a href="#data-engine">Data Engine</a>
           <a href="#use-cases">Use Cases</a>
           <a href="#faq">FAQ</a>
@@ -99,6 +110,7 @@
         <nav class="mobile-nav" aria-label="Mobile Navigation">
           <a href="#why-oohlib">Why OOHLIB</a>
           <a href="#features">Core Features</a>
+          <a href="#media-guides">Media Guides</a>
           <a href="#data-engine">Data Engine</a>
           <a href="#use-cases">Use Cases</a>
           <a href="#faq">FAQ</a>
@@ -125,7 +137,7 @@
               <span class="text-accent">Data-Driven</span> Media Planning
             </h1>
             <p class="hero-desc">
-              We've unified DOOH, billboard, and transit media data with foot traffic and ridership data in one place. With <span class="text-accent">OOHINDEX</span>, a standardized cross-media metric, you can find the optimal media mix for your campaign goals in minutes.
+              We've unified DOOH, billboard, and transit media data with foot traffic and ridership data in one place. With <a class="text-accent index-link" href="#oohindex">OOHINDEX</a>, a standardized cross-media metric, you can find the optimal media mix for your campaign goals in minutes.
             </p>
 
             <div class="hero-cta-group">
@@ -578,6 +590,27 @@
         </div>
       </section>
 
+      <section id="media-guides" class="section">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-tag">MEDIA GUIDES</span>
+            <h2>Explore OOHLIB by media format</h2>
+          </div>
+          <div class="guide-grid">
+            <a class="guide-link dooh" href="./dooh-en.html">
+              <h3>Digital billboards (DOOH)</h3>
+              <p>See how screen placement and visibility affect projected impressions.</p>
+              <strong>Explore screen selection →</strong>
+            </a>
+            <a class="guide-link bus" href="./bus-en.html">
+              <h3>Bus exterior ads</h3>
+              <p>See which neighborhoods and shopping districts a bus route can reach.</p>
+              <strong>Explore route planning →</strong>
+            </a>
+          </div>
+        </div>
+      </section>
+
       <!-- 4. Data Engine Section -->
       <section class="section section-subtle" id="data-engine">
         <div class="container">
@@ -716,6 +749,22 @@
                 schedules, and unit rates across media owners.
               </p>
             </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="oohindex" aria-labelledby="oohindex-title">
+        <div class="container">
+          <div class="index-overview">
+            <div>
+              <span class="section-tag">MEDIA MEASUREMENT</span>
+              <h2 id="oohindex-title">OOHINDEX</h2>
+            </div>
+            <div>
+              <h3>One metric for comparing OOH formats</h3>
+              <p>OOHINDEX is OOHLIB’s standardized metric for comparing the effectiveness of different out-of-home advertising formats.</p>
+              <!-- Add methodology and examples by media format here. -->
+            </div>
           </div>
         </div>
       </section>
@@ -1043,6 +1092,7 @@
         <div class="footer-links">
           <a href="#why-oohlib">Why OOHLIB</a>
           <a href="#features">Core Features</a>
+          <a href="#media-guides">Media Guides</a>
           <a href="#data-engine">Data Engine</a>
           <a href="#use-cases">Use Cases</a>
           <a href="#faq">FAQ</a>

@@ -10,6 +10,16 @@
     />
     <meta name="robots" content="index, follow, noai, noimageai" />
     <meta name="googlebot" content="index, follow, noai, noimageai" />
+    <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml" />
+    <link rel="canonical" href="https://oohlib.thedatalab.co.kr/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="OOHLIB" />
+    <meta property="og:locale" content="ko_KR" />
+    <meta property="og:title" content="OOHLIB — OOH 미디어 플래닝 플랫폼" />
+    <meta property="og:description" content="옥외 매체 데이터와 생활인구, 대중교통 이용인구 분석을 결합해 최적의 미디어 믹스와 예상 노출 성과를 설계하는 OOH 미디어 플래닝 플랫폼 OOHLIB." />
+    <meta property="og:url" content="https://oohlib.thedatalab.co.kr/" />
+    <meta property="og:image" content="https://oohlib.thedatalab.co.kr/assets/dashboard-preview.png" />
+    <meta name="twitter:card" content="summary_large_image" />
     <link rel="alternate" hreflang="ko" href="./index.html" />
     <link rel="alternate" hreflang="en" href="./en.html" />
     <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
@@ -17,7 +27,7 @@
       rel="stylesheet"
       href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/variable/pretendardvariable.css"
     />
-    <link rel="stylesheet" href="./styles.css?v=20261208" />
+    <link rel="stylesheet" href="./styles.css?v=20261219-2" />
     <!-- Google tag (gtag.js) -->
     <script
       async
@@ -64,6 +74,7 @@
         <nav class="main-nav" aria-label="주요 메뉴">
           <a href="#why-oohlib">왜 OOHLIB인가</a>
           <a href="#features">핵심 기능</a>
+          <a href="#media-guides">매체별 기능</a>
           <a href="#data-engine">데이터 엔진</a>
           <a href="#use-cases">활용 사례</a>
           <a href="#faq">FAQ</a>
@@ -97,6 +108,7 @@
         <nav class="mobile-nav" aria-label="모바일 메뉴">
           <a href="#why-oohlib">왜 OOHLIB인가</a>
           <a href="#features">핵심 기능</a>
+          <a href="#media-guides">매체별 기능</a>
           <a href="#data-engine">데이터 엔진</a>
           <a href="#use-cases">활용 사례</a>
           <a href="#faq">FAQ</a>
@@ -125,7 +137,7 @@
             <p class="hero-desc">
               DOOH·빌보드·교통 등 매체 정보 데이터와 생활인구, 대중교통 이용 지표를               
               <br />하나로 통합했습니다. 표준화된 통합 매체 지표인
-              <span class="text-accent">OOHINDEX</span>를 활용해 <br />캠페인
+              <a class="text-accent index-link" href="#oohindex">OOHINDEX</a>를 활용해 <br />캠페인
               목표에 맞는 최적 미디어 믹스를 몇 분 만에 찾아낼 수 있습니다.
             </p>
 
@@ -589,6 +601,27 @@
         </div>
       </section>
 
+      <section id="media-guides" class="section">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-tag">MEDIA GUIDES</span>
+            <h2>매체별로 살펴보는 OOHLIB 기능</h2>
+          </div>
+          <div class="guide-grid">
+            <a class="guide-link dooh" href="./dooh.html">
+              <h3>전광판 (DOOH)</h3>
+              <p>설치 위치와 화면 가시성에 따라 예상 노출이 어떻게 달라지는지 살펴보세요.</p>
+              <strong>전광판 선정 가이드 →</strong>
+            </a>
+            <a class="guide-link bus" href="./bus.html">
+              <h3>버스 외부광고</h3>
+              <p>운행 노선과 주요 상권을 중심으로 광고가 노출될 지역을 살펴보세요.</p>
+              <strong>노선별 기획 가이드 →</strong>
+            </a>
+          </div>
+        </div>
+      </section>
+
       <!-- 4. Data Engine Section -->
       <section class="section section-subtle" id="data-engine">
         <div class="container">
@@ -728,6 +761,22 @@
                 상시 업데이트합니다.
               </p>
             </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="oohindex" aria-labelledby="oohindex-title">
+        <div class="container">
+          <div class="index-overview">
+            <div>
+              <span class="section-tag">MEDIA MEASUREMENT</span>
+              <h2 id="oohindex-title">OOHINDEX</h2>
+            </div>
+            <div>
+              <h3>옥외광고 매체 효과를 비교하는 공통 지표</h3>
+              <p>OOHINDEX는 서로 다른 옥외광고 매체의 효과를 같은 기준으로 비교할 수 있도록 만든 OOHLIB의 통합 지표입니다.</p>
+              <!-- 지표 산출 기준과 매체별 활용 예시 추가 예정 -->
+            </div>
           </div>
         </div>
       </section>
@@ -1055,6 +1104,7 @@
         <div class="footer-links">
           <a href="#why-oohlib">서비스 소개</a>
           <a href="#features">핵심 기능</a>
+          <a href="#media-guides">매체별 기능</a>
           <a href="#data-engine">데이터 엔진</a>
           <a href="#use-cases">활용 사례</a>
           <a href="#faq">FAQ</a>
